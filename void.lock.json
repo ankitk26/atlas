@@ -12,7 +12,13 @@
 		"preview_urls": true,
 		"compatibility_date": "2026-03-24",
 		"account_id": "111fb96a1edafc0fbf78a757ae7911e3",
-		"routes": []
+		"routes": [],
+		"kv_namespaces": [
+			{
+				"binding": "ISR_CACHE",
+				"id": "21d08c9651294a07b6a9a0e55e422893"
+			}
+		]
 	},
-	"text": "{\n  \"name\": \"atlas\",\n  \"workers_dev\": true,\n  \"preview_urls\": true,\n  \"compatibility_date\": \"2026-03-24\",\n  \"account_id\": \"111fb96a1edafc0fbf78a757ae7911e3\",\n  \"routes\": []\n}\n"
+	"text": "{\n  \"name\": \"atlas\",\n  \"workers_dev\": true,\n  \"preview_urls\": true,\n  \"compatibility_date\": \"2026-03-24\",\n  \"account_id\": \"111fb96a1edafc0fbf78a757ae7911e3\",\n  \"routes\": [],\n  \"kv_namespaces\": [\n    {\n      \"binding\": \"ISR_CACHE\",\n      \"id\": \"21d08c9651294a07b6a9a0e55e422893\"\n    }\n  ]\n}\n"
 }

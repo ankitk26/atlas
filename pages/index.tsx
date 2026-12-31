@@ -1,9 +1,15 @@
+import { useQuery } from "@tanstack/react-query";
 import CountriesList from "@/components/countries-list";
 import FilterCountry from "@/components/filter-country";
 import SearchCountry from "@/components/search-country";
-import type { Props } from "./index.server";
+import { countriesKey, fetchCountries } from "@/utils/queries";
 
-export default function HomePage({ countries }: Props) {
+export default function HomePage() {
+	const { data: countries, isPending } = useQuery({
+		queryKey: countriesKey,
+		queryFn: fetchCountries,
+	});
+
 	return (
 		<div className="mx-auto w-11/12 max-w-7xl py-8">
 			<header className="animate-fade-in mb-12 opacity-0">
@@ -21,7 +27,27 @@ export default function HomePage({ countries }: Props) {
 				<FilterCountry />
 			</div>
 
-			<CountriesList countries={countries} />
+			{isPending ? (
+				<CountriesListSkeleton />
+			) : (
+				<CountriesList countries={countries ?? []} />
+			)}
+		</div>
+	);
+}
+
+function CountriesListSkeleton() {
+	return (
+		<div
+			aria-hidden
+			className="mt-12 grid grid-cols-1 items-stretch gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"
+		>
+			{Array.from({ length: 12 }, (_, index) => (
+				<div
+					key={index}
+					className="card-elegant rounded-elegant animate-shimmer h-64 overflow-hidden"
+				/>
+			))}
 		</div>
 	);
 }

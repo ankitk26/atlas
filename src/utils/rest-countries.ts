@@ -63,13 +63,12 @@ function toCountry(record: V5Country): Country {
 	};
 }
 
-async function fetchPage(offset: number): Promise<V5Response> {
+async function fetchJson(path: string): Promise<V5Response> {
 	const apiKey = env.RESTCOUNTRIES_API_KEY;
 
-	const response = await fetch(
-		`${BASE_URL}?limit=${PAGE_SIZE}&offset=${offset}&response_fields=${RESPONSE_FIELDS}`,
-		{ headers: { Authorization: `Bearer ${apiKey}` } },
-	);
+	const response = await fetch(`${BASE_URL}${path}`, {
+		headers: { Authorization: `Bearer ${apiKey}` },
+	});
 
 	const data = (await response.json()) as V5Response;
 
@@ -83,23 +82,43 @@ async function fetchPage(offset: number): Promise<V5Response> {
 	return data;
 }
 
+/** A fetch that is expected to return at most one record. */
+async function fetchSingle(path: string): Promise<Country | null> {
+	const response = await fetchJson(path);
+	const record = response.data?.objects?.[0];
+	return record ? toCountry(record) : null;
+}
+
 async function fetchAllCountries(): Promise<Country[]> {
-	const countries: Country[] = [];
-	let offset = 0;
-	let more = true;
+	// First page tells us the total; the rest load in parallel.
+	const first = await fetchJson(`?limit=${PAGE_SIZE}&offset=0`);
+	const records: V5Country[] = [...(first.data?.objects ?? [])];
 
-	while (more) {
-		const page = await fetchPage(offset);
+	const total = first.data?.meta?.total ?? records.length;
+	const remainingPages = Math.max(0, Math.ceil(total / PAGE_SIZE) - 1);
 
-		for (const record of page.data?.objects ?? []) {
-			countries.push(toCountry(record));
-		}
+	const rest = await Promise.all(
+		Array.from({ length: remainingPages }, (_, index) =>
+			fetchJson(`?limit=${PAGE_SIZE}&offset=${(index + 1) * PAGE_SIZE}`),
+		),
+	);
 
-		more = page.data?.meta?.more === true;
-		offset += PAGE_SIZE;
+	for (const page of rest) {
+		records.push(...(page.data?.objects ?? []));
 	}
 
-	return countries.sort((a, b) => a.name.common.localeCompare(b.name.common));
+	return records
+		.map(toCountry)
+		.sort((a, b) => a.name.common.localeCompare(b.name.common));
+}
+
+/** The full country list when it is already cached (or loading); null when cold. */
+function warmList(): Promise<Country[]> | null {
+	if (cache && Date.now() - cache.fetchedAt < CACHE_TTL) {
+		return Promise.resolve(cache.countries);
+	}
+
+	return loading;
 }
 
 async function loadCountries(): Promise<Country[]> {
@@ -131,27 +150,58 @@ export async function getAllCountries(): Promise<Country[]> {
 export async function getCountryByCode(
 	countryCode: string,
 ): Promise<Country | null> {
-	const countries = await loadCountries();
 	const code = countryCode.toUpperCase();
-	return (
-		countries.find(
-			(country) => country.cca2 === code || country.cca3 === code,
-		) ?? null
-	);
+
+	// Reuse the cached list when it is available so home -> detail needs no API call.
+	const warm = warmList();
+	if (warm) {
+		const countries = await warm;
+		return (
+			countries.find(
+				(country) => country.cca2 === code || country.cca3 === code,
+			) ?? null
+		);
+	}
+
+	// Cold start: one direct lookup instead of loading the whole list.
+	const path =
+		code.length === 2
+			? `/codes.alpha_2/${encodeURIComponent(code)}`
+			: `/codes.alpha_3/${encodeURIComponent(code)}`;
+
+	try {
+		return await fetchSingle(path);
+	} catch (error) {
+		if (error instanceof Error && /404|not found/i.test(error.message)) {
+			return null;
+		}
+		throw error;
+	}
 }
 
-export async function getBorderCountries(
-	borderCodes: string,
-): Promise<Country[]> {
-	const countries = await loadCountries();
-	const codes = new Set(
-		borderCodes
-			.split(",")
-			.map((code) => code.trim().toUpperCase())
-			.filter(Boolean),
+export async function getBorderCountries(country: Country): Promise<Country[]> {
+	if (!country.borders || country.borders.length === 0) {
+		return [];
+	}
+
+	const warm = warmList();
+	if (warm) {
+		const countries = await warm;
+		const codes = new Set(
+			country.borders.map((code) => code.toUpperCase()),
+		);
+
+		return countries.filter(
+			(border) => codes.has(border.cca3) || codes.has(border.cca2),
+		);
+	}
+
+	// Cold start: the API's reverse lookup returns every country that borders this one.
+	const response = await fetchJson(
+		`/borders/${encodeURIComponent(country.cca3)}?response_fields=${RESPONSE_FIELDS}`,
 	);
 
-	return countries.filter(
-		(country) => codes.has(country.cca3) || codes.has(country.cca2),
-	);
+	return (response.data?.objects ?? [])
+		.map(toCountry)
+		.sort((a, b) => a.name.common.localeCompare(b.name.common));
 }

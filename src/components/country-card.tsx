@@ -1,6 +1,8 @@
+import { useQueryClient } from "@tanstack/react-query";
 import { Link } from "@void/react";
 import { Country } from "@/types";
 import { formatPopulation } from "@/utils/format-population";
+import { prefetchCountry } from "@/utils/queries";
 
 interface Props {
 	country: Country;
@@ -8,10 +10,16 @@ interface Props {
 }
 
 export default function CountryCard({ country, index = 0 }: Props) {
+	const queryClient = useQueryClient();
+
+	const prefetch = () => prefetchCountry(queryClient, country.cca2);
+
 	return (
 		<Link
 			href={`/countries/${country.cca2}`}
 			className="group block h-full"
+			onMouseEnter={prefetch}
+			onFocus={prefetch}
 		>
 			<article
 				className="card-elegant animate-slide-up rounded-elegant flex h-full flex-col overflow-hidden opacity-0"
