@@ -1,7 +1,5 @@
-"use client";
-
+import { Link } from "@void/react";
 import { Moon, Sun } from "lucide-react";
-import Link from "next/link";
 import { useCountries } from "@/provider/country-provider";
 
 export default function Header() {

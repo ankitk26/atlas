@@ -1,7 +1,5 @@
-"use client";
-
 import { createContext, useContext, useState } from "react";
-import { useTheme } from "next-themes";
+import { useTheme } from "@/provider/theme-provider";
 
 interface ContextProps {
 	search: string;
@@ -21,18 +19,14 @@ interface ProviderProps {
 export default function CountryProvider({ children }: ProviderProps) {
 	const [search, setSearch] = useState("");
 	const [region, setRegion] = useState("All");
-	const { theme, setTheme } = useTheme();
-
-	const toggleTheme = () => {
-		setTheme(theme === "dark" ? "light" : "dark");
-	};
+	const { theme, toggleTheme } = useTheme();
 
 	return (
 		<CountryContext.Provider
 			value={{
 				search,
 				region,
-				theme: theme || "light",
+				theme,
 				toggleTheme,
 				setSearch,
 				setRegion,

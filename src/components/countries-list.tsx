@@ -1,5 +1,3 @@
-"use client";
-
 import { useCountries } from "@/provider/country-provider";
 import { Country } from "@/types";
 import CountryCard from "./country-card";
@@ -44,7 +42,7 @@ export default function CountriesList({ countries }: Props) {
 				</span>
 				<div className="divider" />
 			</div>
-			<div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 items-stretch">
+			<div className="grid grid-cols-1 items-stretch gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
 				{filteredCountries?.map((country: Country, index: number) => (
 					<CountryCard
 						key={country.cca2}

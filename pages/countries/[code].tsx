@@ -1,102 +1,9 @@
-import { Metadata } from "next";
-import { unstable_cache } from "next/cache";
-import Image from "next/image";
-import Link from "next/link";
+import { Link } from "@void/react";
 import BackButton from "@/components/back-button";
-import { Country } from "@/types";
 import { formatPopulation } from "@/utils/format-population";
+import type { Props } from "./[code].server";
 
-interface Props {
-	params: Promise<{
-		country_code: string;
-	}>;
-}
-
-const getCountryByCode = unstable_cache(
-	async (countryCode: string) => {
-		const response = await fetch(
-			`https://restcountries.com/v3.1/alpha/${countryCode}`,
-		);
-
-		if (!response.ok) {
-			return null;
-		}
-
-		const data = await response.json();
-		return Array.isArray(data) ? data[0] : null;
-	},
-	["country"],
-	{ revalidate: 86400 },
-);
-
-const getBorderCountries = unstable_cache(
-	async (borderCodes: string) => {
-		const response = await fetch(
-			`https://restcountries.com/v3.1/alpha?codes=${borderCodes}`,
-		);
-
-		if (!response.ok) {
-			return [];
-		}
-
-		const data = await response.json();
-		return (Array.isArray(data) ? data : []).sort(
-			(a: Country, b: Country) =>
-				a.name.common.localeCompare(b.name.common),
-		);
-	},
-	["border-countries"],
-	{ revalidate: 86400 },
-);
-
-export async function generateStaticParams() {
-	const response = await fetch(
-		"https://restcountries.com/v3.1/all?fields=cca2",
-	);
-	const countries = await response.json();
-	return countries.map((country: { cca2: string }) => ({
-		country_code: country.cca2,
-	}));
-}
-
-export async function generateMetadata({ params }: Props): Promise<Metadata> {
-	const { country_code } = await params;
-	const country = await getCountryByCode(country_code);
-
-	if (!country) {
-		return {
-			title: "Country Not Found | Atlas",
-		};
-	}
-
-	return {
-		title: `${country.name.common} | Atlas`,
-	};
-}
-
-export default async function CountryPage({ params }: Props) {
-	const { country_code } = await params;
-	const country = await getCountryByCode(country_code);
-
-	if (!country) {
-		return (
-			<div className="mx-auto w-11/12 max-w-7xl py-20 text-center">
-				<p className="text-muted font-light">Country not found</p>
-			</div>
-		);
-	}
-
-	let borderCountries: Country[] = [];
-
-	if (country.borders && country.borders.length > 0) {
-		const borderCodes = country.borders.join(",");
-		try {
-			borderCountries = await getBorderCountries(borderCodes);
-		} catch {
-			// Silently handle error
-		}
-	}
-
+export default function CountryPage({ country, borderCountries }: Props) {
 	return (
 		<div className="mx-auto w-11/12 max-w-7xl py-8">
 			<BackButton />
@@ -104,13 +11,10 @@ export default async function CountryPage({ params }: Props) {
 			<div className="mt-12 grid items-start gap-12 lg:grid-cols-2 lg:gap-20">
 				<div className="animate-slide-up opacity-0">
 					<div className="rounded-elegant border-border/40 bg-secondary relative aspect-4/3 overflow-hidden border">
-						<Image
+						<img
 							src={country.flags.svg}
 							alt={`Flag of ${country.name.common}`}
-							fill
-							sizes="(max-width: 1024px) 100vw, 50vw"
-							className="object-cover"
-							priority
+							className="absolute inset-0 h-full w-full object-cover"
 						/>
 					</div>
 				</div>
@@ -219,13 +123,14 @@ export default async function CountryPage({ params }: Props) {
 							</dt>
 							<ul className="mt-2 flex flex-wrap gap-2">
 								{borderCountries.map((border) => (
-									<Link
-										href={`/countries/${border.cca2}`}
-										key={border.cca2}
-										className="btn-elegant rounded-elegant px-4 py-2 text-sm"
-									>
-										{border.name.common}
-									</Link>
+									<li key={border.cca2}>
+										<Link
+											href={`/countries/${border.cca2}`}
+											className="btn-elegant rounded-elegant px-4 py-2 text-sm"
+										>
+											{border.name.common}
+										</Link>
+									</li>
 								))}
 							</ul>
 						</div>

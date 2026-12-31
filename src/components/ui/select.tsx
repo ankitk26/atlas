@@ -1,5 +1,3 @@
-"use client";
-
 import { Select as SelectPrimitive } from "@base-ui/react/select";
 import { ChevronDownIcon, CheckIcon, ChevronUpIcon } from "lucide-react";
 import * as React from "react";
@@ -49,7 +47,7 @@ function SelectTrigger({
 			{children}
 			<SelectPrimitive.Icon
 				render={
-					<ChevronDownIcon className="pointer-events-none size-4 shrink-0 text-muted" />
+					<ChevronDownIcon className="text-muted pointer-events-none size-4 shrink-0" />
 				}
 			/>
 		</SelectPrimitive.Trigger>
@@ -90,7 +88,7 @@ function SelectContent({
 					{...props}
 				>
 					<SelectScrollUpButton />
-					<SelectPrimitive.List className="max-h-[300px] overflow-y-auto overflow-x-hidden p-1">
+					<SelectPrimitive.List className="max-h-[300px] overflow-x-hidden overflow-y-auto p-1">
 						{children}
 					</SelectPrimitive.List>
 					<SelectScrollDownButton />
@@ -136,7 +134,7 @@ function SelectItem({
 			<SelectPrimitive.ItemIndicator
 				render={
 					<span className="pointer-events-none absolute right-2 flex h-4 w-4 items-center justify-center">
-						<CheckIcon className="size-4 text-accent" />
+						<CheckIcon className="text-accent size-4" />
 					</span>
 				}
 			/>

@@ -1,6 +1,8 @@
 # Atlas
 
-A simple country explorer built with Next.js.
+A simple country explorer built with [Void](https://void.cloud), deployed to Cloudflare Workers.
+
+**Live:** https://atlas.antr.workers.dev
 
 ## What it does
 
@@ -9,26 +11,45 @@ Shows all countries with their flags, population, region, and capital. You can s
 ## Running locally
 
 ```bash
-npm install
-npm run dev
+pnpm install
+pnpm run dev
 ```
 
-Open http://localhost:3000
+Open http://localhost:5173
 
 ## Tech used
 
-- Next.js 16
-- React 19
-- Tailwind CSS v4
-- oxlint + oxfmt
+- [Void](https://void.cloud) — full-stack framework for Cloudflare Workers, powered by Vite
+- [Vite+](https://viteplus.dev) — unified toolchain (`vp` for dev, build, lint, and format)
+- React 19 + Tailwind CSS v4
+- pnpm
 
-## Scripts
+## Structure
 
-- `npm run dev` - start dev server
-- `npm run build` - build for production
-- `npm run lint` - run oxlint
-- `npm run format` - format with oxfmt
+Void's file-based conventions:
+
+- `pages/` — UI: `index.tsx` (home), `countries/[code].tsx` (detail), `_not-found`, `_error`
+- `pages/*.server.ts` — server loaders that fetch country data
+- `src/` — shared components, providers, types, and utilities
+- `public/` — static assets
+- `void.config.ts` — Void app config (head defaults, Cloudflare Worker settings)
+- `env.ts` — environment schema
 
 ## Data
 
-Country data comes from [REST Countries API](https://restcountries.com/).
+Country data comes from the [REST Countries API v5](https://restcountries.com). The key is read from `RESTCOUNTRIES_API_KEY`:
+
+- Local: put it in `.env` (gitignored)
+- Production: it's set as a Cloudflare Worker secret on the `atlas` Worker
+
+## Scripts
+
+- `pnpm run dev` - start dev server (`vp dev`)
+- `pnpm run build` - build for production (`vp build`)
+- `pnpm run deploy` - deploy to Cloudflare Workers (`void deploy`)
+- `pnpm run lint` - run oxlint (`vp lint`)
+- `pnpm run format` - format with oxfmt (`vp fmt`)
+
+## Notes
+
+- `void`'s local D1 dev tooling needs `better-sqlite3`, which requires a C++ build toolchain (Visual Studio on Windows). This app doesn't use a database, so if the build script fails during `pnpm install`, it's safe to ignore.

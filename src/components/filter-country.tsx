@@ -1,5 +1,3 @@
-"use client";
-
 import { useCountries } from "@/provider/country-provider";
 import {
 	Select,
@@ -24,7 +22,10 @@ export default function FilterCountry() {
 
 	return (
 		<div className="w-full max-w-[200px]">
-			<Select value={region} onValueChange={(val) => setRegion(val || "All")}>
+			<Select
+				value={region}
+				onValueChange={(val) => setRegion(val || "All")}
+			>
 				<SelectTrigger>
 					<SelectValue placeholder="Filter by region" />
 				</SelectTrigger>
