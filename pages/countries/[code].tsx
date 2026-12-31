@@ -1,21 +1,50 @@
 import { Link } from "@void/react";
+import { useState } from "react";
 import BackButton from "@/components/back-button";
+import CountryGlobe from "@/components/country-globe";
 import { formatPopulation } from "@/utils/format-population";
 import type { Props } from "./[code].server";
 
 export default function CountryPage({ country, borderCountries }: Props) {
+	const [view, setView] = useState<"flag" | "globe">("flag");
+
 	return (
 		<div className="mx-auto w-11/12 max-w-7xl py-8">
 			<BackButton />
 
 			<div className="mt-12 grid items-start gap-12 lg:grid-cols-2 lg:gap-20">
 				<div className="animate-slide-up opacity-0">
+					<div className="mb-4 flex justify-center gap-1">
+						{(["flag", "globe"] as const).map((option) => (
+							<button
+								key={option}
+								type="button"
+								onClick={() => setView(option)}
+								className={
+									view === option
+										? "bg-accent/10 text-accent rounded-elegant px-4 py-1.5 text-sm"
+										: "text-muted hover:text-foreground rounded-elegant px-4 py-1.5 text-sm"
+								}
+							>
+								{option === "flag" ? "Flag" : "Globe"}
+							</button>
+						))}
+					</div>
+
 					<div className="rounded-elegant border-border/40 bg-secondary relative aspect-4/3 overflow-hidden border">
-						<img
-							src={country.flags.svg}
-							alt={`Flag of ${country.name.common}`}
-							className="absolute inset-0 h-full w-full object-contain p-3"
-						/>
+						{view === "flag" ? (
+							<img
+								src={country.flags.svg}
+								alt={`Flag of ${country.name.common}`}
+								className="absolute inset-0 h-full w-full object-contain p-3"
+							/>
+						) : (
+							<CountryGlobe
+								key={country.cca3}
+								cca3={country.cca3}
+								borders={country.borders ?? []}
+							/>
+						)}
 					</div>
 				</div>
 
