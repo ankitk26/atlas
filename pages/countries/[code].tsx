@@ -14,7 +14,7 @@ export default function CountryPage({ country, borderCountries }: Props) {
 						<img
 							src={country.flags.svg}
 							alt={`Flag of ${country.name.common}`}
-							className="absolute inset-0 h-full w-full object-cover"
+							className="absolute inset-0 h-full w-full object-contain p-3"
 						/>
 					</div>
 				</div>
