@@ -1,6 +1,7 @@
 export type Country = {
 	name: { common: string; official: string };
 	cca2: string;
+	cca3: string;
 	capital?: string[];
 	region: string;
 	subregion?: string;
@@ -15,7 +16,7 @@ export type Country = {
 /** Raw country record shape from the REST Countries v5 API. */
 export type V5Country = {
 	names?: { common?: string; official?: string };
-	codes?: { alpha_2?: string };
+	codes?: { alpha_2?: string; alpha_3?: string };
 	capitals?: Array<{ name?: string }>;
 	region?: string;
 	subregion?: string;

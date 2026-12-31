@@ -9,6 +9,7 @@ const RESPONSE_FIELDS = [
 	"names.common",
 	"names.official",
 	"codes.alpha_2",
+	"codes.alpha_3",
 	"capitals",
 	"region",
 	"subregion",
@@ -47,6 +48,7 @@ function toCountry(record: V5Country): Country {
 			official: record.names?.official ?? "",
 		},
 		cca2: record.codes?.alpha_2 ?? "",
+		cca3: record.codes?.alpha_3 ?? "",
 		capital: (record.capitals ?? [])
 			.map((capital) => capital.name)
 			.filter((name): name is string => Boolean(name)),
@@ -131,7 +133,11 @@ export async function getCountryByCode(
 ): Promise<Country | null> {
 	const countries = await loadCountries();
 	const code = countryCode.toUpperCase();
-	return countries.find((country) => country.cca2 === code) ?? null;
+	return (
+		countries.find(
+			(country) => country.cca2 === code || country.cca3 === code,
+		) ?? null
+	);
 }
 
 export async function getBorderCountries(
@@ -145,5 +151,7 @@ export async function getBorderCountries(
 			.filter(Boolean),
 	);
 
-	return countries.filter((country) => codes.has(country.cca2));
+	return countries.filter(
+		(country) => codes.has(country.cca3) || codes.has(country.cca2),
+	);
 }
