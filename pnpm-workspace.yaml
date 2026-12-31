@@ -11,6 +11,4 @@ catalog:
     vite-plus: 1.12.0
 overrides:
     vite@*: "catalog:"
-minimumReleaseAgeExclude:
-    - "@fontsource-variable/outfit@6.0.1"
-    - "@fontsource-variable/playfair-display@6.0.2"
+minimumReleaseAge: 1440
