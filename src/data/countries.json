@@ -1,0 +1,4387 @@
+[
+	{
+		"name": { "common": "Abkhazia", "official": "Republic of Abkhazia" },
+		"cca2": "",
+		"cca3": "",
+		"capital": ["Sukhumi"],
+		"region": "Asia",
+		"subregion": "Western Asia",
+		"population": 244236,
+		"flags": {
+			"svg": "https://flags.restcountries.com/v5/svg/abkhazia.svg"
+		},
+		"borders": ["GEO", "RUS"],
+		"currencies": { "RUB": { "name": "Russian ruble", "symbol": "₽" } },
+		"languages": { "Abkhaz": "Abkhaz", "Russian": "Russian" },
+		"tld": []
+	},
+	{
+		"name": {
+			"common": "Afghanistan",
+			"official": "Islamic Republic of Afghanistan"
+		},
+		"cca2": "AF",
+		"cca3": "AFG",
+		"capital": ["Kabul"],
+		"region": "Asia",
+		"subregion": "Southern Asia",
+		"population": 43844000,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/af.svg" },
+		"borders": ["IRN", "PAK", "TKM", "UZB", "TJK", "CHN"],
+		"currencies": { "AFN": { "name": "Afghan afghani", "symbol": "؋" } },
+		"languages": {
+			"Dari": "Dari",
+			"Pashto": "Pashto",
+			"Turkmen": "Turkmen"
+		},
+		"tld": [".af"]
+	},
+	{
+		"name": { "common": "Åland Islands", "official": "Åland Islands" },
+		"cca2": "AX",
+		"cca3": "ALA",
+		"capital": ["Mariehamn"],
+		"region": "Europe",
+		"subregion": "Northern Europe",
+		"population": 30654,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ax.svg" },
+		"borders": [],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "Swedish": "Swedish" },
+		"tld": [".ax"]
+	},
+	{
+		"name": { "common": "Albania", "official": "Republic of Albania" },
+		"cca2": "AL",
+		"cca3": "ALB",
+		"capital": ["Tirana"],
+		"region": "Europe",
+		"subregion": "Southeast Europe",
+		"population": 2335930,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/al.svg" },
+		"borders": ["MNE", "GRC", "MKD", "UNK"],
+		"currencies": { "ALL": { "name": "Albanian lek", "symbol": "L" } },
+		"languages": { "Albanian": "Albanian" },
+		"tld": [".al"]
+	},
+	{
+		"name": {
+			"common": "Algeria",
+			"official": "People's Democratic Republic of Algeria"
+		},
+		"cca2": "DZ",
+		"cca3": "DZA",
+		"capital": ["Algiers"],
+		"region": "Africa",
+		"subregion": "Northern Africa",
+		"population": 47400000,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/dz.svg" },
+		"borders": ["TUN", "LBY", "NER", "ESH", "MRT", "MLI", "MAR"],
+		"currencies": { "DZD": { "name": "Algerian dinar", "symbol": "د.ج" } },
+		"languages": { "Arabic": "Arabic" },
+		"tld": [".dz", "الجزائر."]
+	},
+	{
+		"name": { "common": "American Samoa", "official": "American Samoa" },
+		"cca2": "AS",
+		"cca3": "ASM",
+		"capital": ["Pago Pago"],
+		"region": "Oceania",
+		"subregion": "Polynesia",
+		"population": 43268,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/as.svg" },
+		"borders": [],
+		"currencies": {
+			"USD": { "name": "United States dollar", "symbol": "$" }
+		},
+		"languages": { "English": "English", "Samoan": "Samoan" },
+		"tld": [".as"]
+	},
+	{
+		"name": { "common": "Andorra", "official": "Principality of Andorra" },
+		"cca2": "AD",
+		"cca3": "AND",
+		"capital": ["Andorra la Vella"],
+		"region": "Europe",
+		"subregion": "Southern Europe",
+		"population": 90271,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ad.svg" },
+		"borders": ["FRA", "ESP"],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "Catalan": "Catalan" },
+		"tld": [".ad"]
+	},
+	{
+		"name": { "common": "Angola", "official": "Republic of Angola" },
+		"cca2": "AO",
+		"cca3": "AGO",
+		"capital": ["Luanda"],
+		"region": "Africa",
+		"subregion": "Middle Africa",
+		"population": 38778554,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ao.svg" },
+		"borders": ["COG", "COD", "ZMB", "NAM"],
+		"currencies": { "AOA": { "name": "Angolan kwanza", "symbol": "Kz" } },
+		"languages": { "Portuguese": "Portuguese" },
+		"tld": [".ao"]
+	},
+	{
+		"name": { "common": "Anguilla", "official": "Anguilla" },
+		"cca2": "AI",
+		"cca3": "AIA",
+		"capital": ["The Valley"],
+		"region": "Americas",
+		"subregion": "Caribbean",
+		"population": 16010,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ai.svg" },
+		"borders": [],
+		"currencies": {
+			"XCD": { "name": "Eastern Caribbean dollar", "symbol": "$" }
+		},
+		"languages": { "English": "English" },
+		"tld": [".ai"]
+	},
+	{
+		"name": { "common": "Antarctica", "official": "Antarctica" },
+		"cca2": "AQ",
+		"cca3": "ATA",
+		"capital": [],
+		"region": "Antarctic",
+		"subregion": "",
+		"population": 1300,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/aq.svg" },
+		"borders": [],
+		"tld": [".aq"]
+	},
+	{
+		"name": {
+			"common": "Antigua and Barbuda",
+			"official": "Antigua and Barbuda"
+		},
+		"cca2": "AG",
+		"cca3": "ATG",
+		"capital": ["Saint John's"],
+		"region": "Americas",
+		"subregion": "Caribbean",
+		"population": 106365,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ag.svg" },
+		"borders": [],
+		"currencies": {
+			"XCD": { "name": "Eastern Caribbean dollar", "symbol": "$" }
+		},
+		"languages": { "English": "English" },
+		"tld": [".ag"]
+	},
+	{
+		"name": { "common": "Argentina", "official": "Argentine Republic" },
+		"cca2": "AR",
+		"cca3": "ARG",
+		"capital": ["Buenos Aires"],
+		"region": "Americas",
+		"subregion": "South America",
+		"population": 46466688,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ar.svg" },
+		"borders": ["BOL", "BRA", "CHL", "PRY", "URY"],
+		"currencies": { "ARS": { "name": "Argentine peso", "symbol": "$" } },
+		"languages": { "Guarani": "Guarani", "Spanish": "Spanish" },
+		"tld": [".ar"]
+	},
+	{
+		"name": { "common": "Armenia", "official": "Republic of Armenia" },
+		"cca2": "AM",
+		"cca3": "ARM",
+		"capital": ["Yerevan"],
+		"region": "Asia",
+		"subregion": "Western Asia",
+		"population": 3103900,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/am.svg" },
+		"borders": ["AZE", "GEO", "IRN", "TUR"],
+		"currencies": { "AMD": { "name": "Armenian dram", "symbol": "֏" } },
+		"languages": { "Armenian": "Armenian" },
+		"tld": [".am"]
+	},
+	{
+		"name": { "common": "Aruba", "official": "Aruba" },
+		"cca2": "AW",
+		"cca3": "ABW",
+		"capital": ["Oranjestad"],
+		"region": "Americas",
+		"subregion": "Caribbean",
+		"population": 110625,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/aw.svg" },
+		"borders": [],
+		"currencies": { "AWG": { "name": "Aruban florin", "symbol": "ƒ" } },
+		"languages": { "Dutch": "Dutch", "Papiamento": "Papiamento" },
+		"tld": [".aw"]
+	},
+	{
+		"name": {
+			"common": "Australia",
+			"official": "Commonwealth of Australia"
+		},
+		"cca2": "AU",
+		"cca3": "AUS",
+		"capital": ["Canberra"],
+		"region": "Oceania",
+		"subregion": "Australia and New Zealand",
+		"population": 27990860,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/au.svg" },
+		"borders": [],
+		"currencies": { "AUD": { "name": "Australian dollar", "symbol": "$" } },
+		"languages": { "English": "English" },
+		"tld": [".au"]
+	},
+	{
+		"name": { "common": "Austria", "official": "Republic of Austria" },
+		"cca2": "AT",
+		"cca3": "AUT",
+		"capital": ["Vienna"],
+		"region": "Europe",
+		"subregion": "Central Europe",
+		"population": 9228795,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/at.svg" },
+		"borders": ["CZE", "DEU", "HUN", "ITA", "LIE", "SVK", "SVN", "CHE"],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "German": "German" },
+		"tld": [".at"]
+	},
+	{
+		"name": {
+			"common": "Azerbaijan",
+			"official": "Republic of Azerbaijan"
+		},
+		"cca2": "AZ",
+		"cca3": "AZE",
+		"capital": ["Baku"],
+		"region": "Asia",
+		"subregion": "Western Asia",
+		"population": 10273450,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/az.svg" },
+		"borders": ["ARM", "GEO", "IRN", "RUS", "TUR"],
+		"currencies": { "AZN": { "name": "Azerbaijani manat", "symbol": "₼" } },
+		"languages": { "Azerbaijani": "Azerbaijani" },
+		"tld": [".az"]
+	},
+	{
+		"name": {
+			"common": "Bahamas",
+			"official": "Commonwealth of the Bahamas"
+		},
+		"cca2": "BS",
+		"cca3": "BHS",
+		"capital": ["Nassau"],
+		"region": "Americas",
+		"subregion": "Caribbean",
+		"population": 398165,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/bs.svg" },
+		"borders": [],
+		"currencies": {
+			"BSD": { "name": "Bahamian dollar", "symbol": "$" },
+			"USD": { "name": "United States dollar", "symbol": "$" }
+		},
+		"languages": { "English": "English" },
+		"tld": [".bs"]
+	},
+	{
+		"name": { "common": "Bahrain", "official": "Kingdom of Bahrain" },
+		"cca2": "BH",
+		"cca3": "BHR",
+		"capital": ["Manama"],
+		"region": "Asia",
+		"subregion": "Western Asia",
+		"population": 1603260,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/bh.svg" },
+		"borders": [],
+		"currencies": { "BHD": { "name": "Bahraini dinar", "symbol": ".د.ب" } },
+		"languages": { "Arabic": "Arabic" },
+		"tld": [".bh"]
+	},
+	{
+		"name": {
+			"common": "Bangladesh",
+			"official": "People's Republic of Bangladesh"
+		},
+		"cca2": "BD",
+		"cca3": "BGD",
+		"capital": ["Dhaka"],
+		"region": "Asia",
+		"subregion": "Southern Asia",
+		"population": 169828911,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/bd.svg" },
+		"borders": ["MMR", "IND"],
+		"currencies": { "BDT": { "name": "Bangladeshi taka", "symbol": "৳" } },
+		"languages": { "Bengali": "Bengali" },
+		"tld": [".bd"]
+	},
+	{
+		"name": { "common": "Barbados", "official": "Barbados" },
+		"cca2": "BB",
+		"cca3": "BRB",
+		"capital": ["Bridgetown"],
+		"region": "Americas",
+		"subregion": "Caribbean",
+		"population": 261692,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/bb.svg" },
+		"borders": [],
+		"currencies": { "BBD": { "name": "Barbadian dollar", "symbol": "$" } },
+		"languages": { "English": "English" },
+		"tld": [".bb"]
+	},
+	{
+		"name": { "common": "Belarus", "official": "Republic of Belarus" },
+		"cca2": "BY",
+		"cca3": "BLR",
+		"capital": ["Minsk"],
+		"region": "Europe",
+		"subregion": "Eastern Europe",
+		"population": 9056080,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/by.svg" },
+		"borders": ["LVA", "LTU", "POL", "RUS", "UKR"],
+		"currencies": { "BYN": { "name": "Belarusian ruble", "symbol": "Br" } },
+		"languages": { "Belarusian": "Belarusian", "Russian": "Russian" },
+		"tld": [".by"]
+	},
+	{
+		"name": { "common": "Belgium", "official": "Kingdom of Belgium" },
+		"cca2": "BE",
+		"cca3": "BEL",
+		"capital": ["Brussels"],
+		"region": "Europe",
+		"subregion": "Western Europe",
+		"population": 11956868,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/be.svg" },
+		"borders": ["FRA", "DEU", "LUX", "NLD"],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": {
+			"German": "German",
+			"French": "French",
+			"Dutch": "Dutch"
+		},
+		"tld": [".be"]
+	},
+	{
+		"name": { "common": "Belize", "official": "Belize" },
+		"cca2": "BZ",
+		"cca3": "BLZ",
+		"capital": ["Belmopan"],
+		"region": "Americas",
+		"subregion": "Central America",
+		"population": 418982,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/bz.svg" },
+		"borders": ["GTM", "MEX"],
+		"currencies": { "BZD": { "name": "Belize dollar", "symbol": "$" } },
+		"languages": {
+			"Belize Kriol": "Belize Kriol",
+			"English": "English",
+			"Spanish": "Spanish"
+		},
+		"tld": [".bz"]
+	},
+	{
+		"name": { "common": "Benin", "official": "Republic of Benin" },
+		"cca2": "BJ",
+		"cca3": "BEN",
+		"capital": ["Porto-Novo"],
+		"region": "Africa",
+		"subregion": "Western Africa",
+		"population": 13551992,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/bj.svg" },
+		"borders": ["BFA", "NER", "NGA", "TGO"],
+		"currencies": {
+			"XOF": { "name": "West African CFA franc", "symbol": "Fr" }
+		},
+		"languages": { "French": "French" },
+		"tld": [".bj"]
+	},
+	{
+		"name": { "common": "Bermuda", "official": "Bermuda" },
+		"cca2": "BM",
+		"cca3": "BMU",
+		"capital": ["Hamilton"],
+		"region": "Americas",
+		"subregion": "North America",
+		"population": 64055,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/bm.svg" },
+		"borders": [],
+		"currencies": { "BMD": { "name": "Bermudian dollar", "symbol": "$" } },
+		"languages": { "English": "English" },
+		"tld": [".bm"]
+	},
+	{
+		"name": { "common": "Bhutan", "official": "Kingdom of Bhutan" },
+		"cca2": "BT",
+		"cca3": "BTN",
+		"capital": ["Thimphu"],
+		"region": "Asia",
+		"subregion": "Southern Asia",
+		"population": 790718,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/bt.svg" },
+		"borders": ["CHN", "IND"],
+		"currencies": {
+			"BTN": { "name": "Bhutanese ngultrum", "symbol": "Nu." },
+			"INR": { "name": "Indian rupee", "symbol": "₹" }
+		},
+		"languages": { "Dzongkha": "Dzongkha" },
+		"tld": [".bt"]
+	},
+	{
+		"name": {
+			"common": "Bolivia",
+			"official": "Plurinational State of Bolivia"
+		},
+		"cca2": "BO",
+		"cca3": "BOL",
+		"capital": ["Sucre", "La Paz"],
+		"region": "Americas",
+		"subregion": "South America",
+		"population": 11365333,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/bo.svg" },
+		"borders": ["ARG", "BRA", "CHL", "PRY", "PER"],
+		"currencies": {
+			"BOB": { "name": "Bolivian boliviano", "symbol": "Bs." }
+		},
+		"languages": {
+			"Aymara": "Aymara",
+			"Guarani": "Guarani",
+			"Quechua": "Quechua",
+			"Spanish": "Spanish"
+		},
+		"tld": [".bo"]
+	},
+	{
+		"name": {
+			"common": "Bosnia and Herzegovina",
+			"official": "Bosnia and Herzegovina"
+		},
+		"cca2": "BA",
+		"cca3": "BIH",
+		"capital": ["Sarajevo"],
+		"region": "Europe",
+		"subregion": "Southeast Europe",
+		"population": 3402000,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ba.svg" },
+		"borders": ["HRV", "MNE", "SRB"],
+		"currencies": {
+			"BAM": {
+				"name": "Bosnia and Herzegovina convertible mark",
+				"symbol": "KM"
+			}
+		},
+		"languages": {
+			"Bosnian": "Bosnian",
+			"Croatian": "Croatian",
+			"Serbian": "Serbian"
+		},
+		"tld": [".ba"]
+	},
+	{
+		"name": { "common": "Botswana", "official": "Republic of Botswana" },
+		"cca2": "BW",
+		"cca3": "BWA",
+		"capital": ["Gaborone"],
+		"region": "Africa",
+		"subregion": "Southern Africa",
+		"population": 2515633,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/bw.svg" },
+		"borders": ["NAM", "ZAF", "ZMB", "ZWE"],
+		"currencies": { "BWP": { "name": "Botswana pula", "symbol": "P" } },
+		"languages": { "English": "English", "Tswana": "Tswana" },
+		"tld": [".bw"]
+	},
+	{
+		"name": { "common": "Bouvet Island", "official": "Bouvet Island" },
+		"cca2": "BV",
+		"cca3": "BVT",
+		"capital": [],
+		"region": "Antarctic",
+		"subregion": "",
+		"population": 0,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/bv.svg" },
+		"borders": [],
+		"languages": { "Norwegian": "Norwegian" },
+		"tld": [".bv"]
+	},
+	{
+		"name": {
+			"common": "Brazil",
+			"official": "Federative Republic of Brazil"
+		},
+		"cca2": "BR",
+		"cca3": "BRA",
+		"capital": ["Brasília"],
+		"region": "Americas",
+		"subregion": "South America",
+		"population": 214211951,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/br.svg" },
+		"borders": [
+			"ARG",
+			"BOL",
+			"COL",
+			"GUF",
+			"GUY",
+			"PRY",
+			"PER",
+			"SUR",
+			"URY",
+			"VEN"
+		],
+		"currencies": { "BRL": { "name": "Brazilian real", "symbol": "R$" } },
+		"languages": { "Portuguese": "Portuguese" },
+		"tld": [".br"]
+	},
+	{
+		"name": {
+			"common": "British Indian Ocean Territory",
+			"official": "British Indian Ocean Territory"
+		},
+		"cca2": "IO",
+		"cca3": "IOT",
+		"capital": ["Diego Garcia"],
+		"region": "Africa",
+		"subregion": "Eastern Africa",
+		"population": 2000,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/io.svg" },
+		"borders": [],
+		"currencies": {
+			"USD": { "name": "United States dollar", "symbol": "$" }
+		},
+		"languages": { "English": "English" },
+		"tld": [".io"]
+	},
+	{
+		"name": {
+			"common": "British Virgin Islands",
+			"official": "Virgin Islands"
+		},
+		"cca2": "VG",
+		"cca3": "VGB",
+		"capital": ["Road Town"],
+		"region": "Americas",
+		"subregion": "Caribbean",
+		"population": 38984,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/vg.svg" },
+		"borders": [],
+		"currencies": {
+			"USD": { "name": "United States dollar", "symbol": "$" }
+		},
+		"languages": { "English": "English" },
+		"tld": [".vg"]
+	},
+	{
+		"name": {
+			"common": "Brunei",
+			"official": "Nation of Brunei, the Abode of Peace"
+		},
+		"cca2": "BN",
+		"cca3": "BRN",
+		"capital": ["Bandar Seri Begawan"],
+		"region": "Asia",
+		"subregion": "South-Eastern Asia",
+		"population": 458600,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/bn.svg" },
+		"borders": ["MYS"],
+		"currencies": {
+			"BND": { "name": "Brunei dollar", "symbol": "$" },
+			"SGD": { "name": "Singapore dollar", "symbol": "$" }
+		},
+		"languages": { "Malay": "Malay" },
+		"tld": [".bn"]
+	},
+	{
+		"name": { "common": "Bulgaria", "official": "Republic of Bulgaria" },
+		"cca2": "BG",
+		"cca3": "BGR",
+		"capital": ["Sofia"],
+		"region": "Europe",
+		"subregion": "Southeast Europe",
+		"population": 6423207,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/bg.svg" },
+		"borders": ["GRC", "MKD", "ROU", "SRB", "TUR"],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "Bulgarian": "Bulgarian" },
+		"tld": [".bg"]
+	},
+	{
+		"name": { "common": "Burkina Faso", "official": "Burkina Faso" },
+		"cca2": "BF",
+		"cca3": "BFA",
+		"capital": ["Ouagadougou"],
+		"region": "Africa",
+		"subregion": "Western Africa",
+		"population": 22489126,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/bf.svg" },
+		"borders": ["BEN", "CIV", "GHA", "MLI", "NER", "TGO"],
+		"currencies": {
+			"XOF": { "name": "West African CFA franc", "symbol": "Fr" }
+		},
+		"languages": { "French": "French" },
+		"tld": [".bf"]
+	},
+	{
+		"name": { "common": "Burundi", "official": "Republic of Burundi" },
+		"cca2": "BI",
+		"cca3": "BDI",
+		"capital": ["Gitega"],
+		"region": "Africa",
+		"subregion": "Eastern Africa",
+		"population": 12332788,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/bi.svg" },
+		"borders": ["COD", "RWA", "TZA"],
+		"currencies": { "BIF": { "name": "Burundian franc", "symbol": "Fr" } },
+		"languages": { "French": "French", "Rundi": "Rundi" },
+		"tld": [".bi"]
+	},
+	{
+		"name": {
+			"common": "Cabo Verde",
+			"official": "Republic of Cabo Verde"
+		},
+		"cca2": "CV",
+		"cca3": "CPV",
+		"capital": ["Praia"],
+		"region": "Africa",
+		"subregion": "Western Africa",
+		"population": 491233,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/cv.svg" },
+		"borders": [],
+		"currencies": {
+			"CVE": { "name": "Cape Verdean escudo", "symbol": "Esc" }
+		},
+		"languages": { "Portuguese": "Portuguese" },
+		"tld": [".cv"]
+	},
+	{
+		"name": { "common": "Cambodia", "official": "Kingdom of Cambodia" },
+		"cca2": "KH",
+		"cca3": "KHM",
+		"capital": ["Phnom Penh"],
+		"region": "Asia",
+		"subregion": "South-Eastern Asia",
+		"population": 17816143,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/kh.svg" },
+		"borders": ["LAO", "THA", "VNM"],
+		"currencies": {
+			"KHR": { "name": "Cambodian riel", "symbol": "៛" },
+			"USD": { "name": "United States dollar", "symbol": "$" }
+		},
+		"languages": { "Khmer": "Khmer" },
+		"tld": [".kh"]
+	},
+	{
+		"name": { "common": "Cameroon", "official": "Republic of Cameroon" },
+		"cca2": "CM",
+		"cca3": "CMR",
+		"capital": ["Yaoundé"],
+		"region": "Africa",
+		"subregion": "Middle Africa",
+		"population": 29442327,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/cm.svg" },
+		"borders": ["CAF", "TCD", "COG", "GNQ", "GAB", "NGA"],
+		"currencies": {
+			"XAF": { "name": "Central African CFA franc", "symbol": "Fr" }
+		},
+		"languages": { "English": "English", "French": "French" },
+		"tld": [".cm"]
+	},
+	{
+		"name": { "common": "Canada", "official": "Canada" },
+		"cca2": "CA",
+		"cca3": "CAN",
+		"capital": ["Ottawa"],
+		"region": "Americas",
+		"subregion": "North America",
+		"population": 41859936,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ca.svg" },
+		"borders": ["USA"],
+		"currencies": { "CAD": { "name": "Canadian dollar", "symbol": "$" } },
+		"languages": { "English": "English", "French": "French" },
+		"tld": [".ca"]
+	},
+	{
+		"name": {
+			"common": "Caribbean Netherlands",
+			"official": "Bonaire, Sint Eustatius and Saba"
+		},
+		"cca2": "BQ",
+		"cca3": "BES",
+		"capital": ["Kralendijk"],
+		"region": "Americas",
+		"subregion": "Caribbean",
+		"population": 31980,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/bq.svg" },
+		"borders": [],
+		"currencies": {
+			"USD": { "name": "United States dollar", "symbol": "$" }
+		},
+		"languages": {
+			"English": "English",
+			"Dutch": "Dutch",
+			"Papiamento": "Papiamento"
+		},
+		"tld": [".bq", ".nl"]
+	},
+	{
+		"name": { "common": "Cayman Islands", "official": "Cayman Islands" },
+		"cca2": "KY",
+		"cca3": "CYM",
+		"capital": ["George Town"],
+		"region": "Americas",
+		"subregion": "Caribbean",
+		"population": 90577,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ky.svg" },
+		"borders": [],
+		"currencies": {
+			"KYD": { "name": "Cayman Islands dollar", "symbol": "$" }
+		},
+		"languages": { "English": "English" },
+		"tld": [".ky"]
+	},
+	{
+		"name": {
+			"common": "Central African Republic",
+			"official": "Central African Republic"
+		},
+		"cca2": "CF",
+		"cca3": "CAF",
+		"capital": ["Bangui"],
+		"region": "Africa",
+		"subregion": "Middle Africa",
+		"population": 5513282,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/cf.svg" },
+		"borders": ["CMR", "TCD", "COD", "COG", "SSD", "SDN"],
+		"currencies": {
+			"XAF": { "name": "Central African CFA franc", "symbol": "Fr" }
+		},
+		"languages": { "French": "French", "Sango": "Sango" },
+		"tld": [".cf"]
+	},
+	{
+		"name": { "common": "Chad", "official": "Republic of Chad" },
+		"cca2": "TD",
+		"cca3": "TCD",
+		"capital": ["N'Djamena"],
+		"region": "Africa",
+		"subregion": "Middle Africa",
+		"population": 20031602,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/td.svg" },
+		"borders": ["CMR", "CAF", "LBY", "NER", "NGA", "SDN"],
+		"currencies": {
+			"XAF": { "name": "Central African CFA franc", "symbol": "Fr" }
+		},
+		"languages": { "Arabic": "Arabic", "French": "French" },
+		"tld": [".td"]
+	},
+	{
+		"name": { "common": "Chile", "official": "Republic of Chile" },
+		"cca2": "CL",
+		"cca3": "CHL",
+		"capital": ["Santiago"],
+		"region": "Americas",
+		"subregion": "South America",
+		"population": 20150948,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/cl.svg" },
+		"borders": ["ARG", "BOL", "PER"],
+		"currencies": { "CLP": { "name": "Chilean peso", "symbol": "$" } },
+		"languages": { "Spanish": "Spanish" },
+		"tld": [".cl"]
+	},
+	{
+		"name": { "common": "China", "official": "People's Republic of China" },
+		"cca2": "CN",
+		"cca3": "CHN",
+		"capital": ["Beijing"],
+		"region": "Asia",
+		"subregion": "Eastern Asia",
+		"population": 1404890000,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/cn.svg" },
+		"borders": [
+			"AFG",
+			"BTN",
+			"MMR",
+			"HKG",
+			"IND",
+			"KAZ",
+			"NPL",
+			"PRK",
+			"KGZ",
+			"LAO",
+			"MAC",
+			"MNG",
+			"PAK",
+			"RUS",
+			"TJK",
+			"VNM"
+		],
+		"currencies": { "CNY": { "name": "Chinese yuan", "symbol": "¥" } },
+		"languages": { "Chinese": "Chinese" },
+		"tld": [".cn", ".中国", ".中國", ".公司", ".网络"]
+	},
+	{
+		"name": {
+			"common": "Christmas Island",
+			"official": "Territory of Christmas Island"
+		},
+		"cca2": "CX",
+		"cca3": "CXR",
+		"capital": ["Flying Fish Cove"],
+		"region": "Oceania",
+		"subregion": "Australia and New Zealand",
+		"population": 1692,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/cx.svg" },
+		"borders": [],
+		"currencies": { "AUD": { "name": "Australian dollar", "symbol": "$" } },
+		"languages": { "English": "English" },
+		"tld": [".cx"]
+	},
+	{
+		"name": {
+			"common": "Cocos (Keeling) Islands",
+			"official": "Territory of the Cocos (Keeling) Islands"
+		},
+		"cca2": "CC",
+		"cca3": "CCK",
+		"capital": ["West Island"],
+		"region": "Oceania",
+		"subregion": "Australia and New Zealand",
+		"population": 593,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/cc.svg" },
+		"borders": [],
+		"currencies": { "AUD": { "name": "Australian dollar", "symbol": "$" } },
+		"languages": { "English": "English" },
+		"tld": [".cc"]
+	},
+	{
+		"name": { "common": "Colombia", "official": "Republic of Colombia" },
+		"cca2": "CO",
+		"cca3": "COL",
+		"capital": ["Bogotá"],
+		"region": "Americas",
+		"subregion": "South America",
+		"population": 53399171,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/co.svg" },
+		"borders": ["BRA", "ECU", "PAN", "PER", "VEN"],
+		"currencies": { "COP": { "name": "Colombian peso", "symbol": "$" } },
+		"languages": { "Spanish": "Spanish" },
+		"tld": [".co"]
+	},
+	{
+		"name": { "common": "Comoros", "official": "Union of the Comoros" },
+		"cca2": "KM",
+		"cca3": "COM",
+		"capital": ["Moroni"],
+		"region": "Africa",
+		"subregion": "Eastern Africa",
+		"population": 944388,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/km.svg" },
+		"borders": [],
+		"currencies": { "KMF": { "name": "Comorian franc", "symbol": "Fr" } },
+		"languages": {
+			"Arabic": "Arabic",
+			"French": "French",
+			"Ngazidja Comorian": "Ngazidja Comorian"
+		},
+		"tld": [".km"]
+	},
+	{
+		"name": { "common": "Congo", "official": "Republic of the Congo" },
+		"cca2": "CG",
+		"cca3": "COG",
+		"capital": ["Brazzaville"],
+		"region": "Africa",
+		"subregion": "Middle Africa",
+		"population": 6332961,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/cg.svg" },
+		"borders": ["AGO", "CMR", "CAF", "COD", "GAB"],
+		"currencies": {
+			"XAF": { "name": "Central African CFA franc", "symbol": "Fr" }
+		},
+		"languages": {
+			"French": "French",
+			"Kongo": "Kongo",
+			"Lingala": "Lingala"
+		},
+		"tld": [".cg"]
+	},
+	{
+		"name": { "common": "Cook Islands", "official": "Cook Islands" },
+		"cca2": "CK",
+		"cca3": "COK",
+		"capital": ["Avarua"],
+		"region": "Oceania",
+		"subregion": "Polynesia",
+		"population": 15040,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ck.svg" },
+		"borders": [],
+		"currencies": {
+			"CKD": { "name": "Cook Islands dollar", "symbol": "$" },
+			"NZD": { "name": "New Zealand dollar", "symbol": "$" }
+		},
+		"languages": {
+			"English": "English",
+			"Cook Islands Maori": "Cook Islands Maori"
+		},
+		"tld": [".ck"]
+	},
+	{
+		"name": {
+			"common": "Costa Rica",
+			"official": "Republic of Costa Rica"
+		},
+		"cca2": "CR",
+		"cca3": "CRI",
+		"capital": ["San José"],
+		"region": "Americas",
+		"subregion": "Central America",
+		"population": 5160700,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/cr.svg" },
+		"borders": ["NIC", "PAN"],
+		"currencies": { "CRC": { "name": "Costa Rican colón", "symbol": "₡" } },
+		"languages": { "Spanish": "Spanish" },
+		"tld": [".cr"]
+	},
+	{
+		"name": { "common": "Croatia", "official": "Republic of Croatia" },
+		"cca2": "HR",
+		"cca3": "HRV",
+		"capital": ["Zagreb"],
+		"region": "Europe",
+		"subregion": "Southeast Europe",
+		"population": 3874993,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/hr.svg" },
+		"borders": ["BIH", "HUN", "MNE", "SRB", "SVN"],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "Croatian": "Croatian" },
+		"tld": [".hr"]
+	},
+	{
+		"name": { "common": "Cuba", "official": "Republic of Cuba" },
+		"cca2": "CU",
+		"cca3": "CUB",
+		"capital": ["Havana"],
+		"region": "Americas",
+		"subregion": "Caribbean",
+		"population": 9434593,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/cu.svg" },
+		"borders": [],
+		"currencies": { "CUP": { "name": "Cuban peso", "symbol": "$" } },
+		"languages": { "Spanish": "Spanish" },
+		"tld": [".cu"]
+	},
+	{
+		"name": { "common": "Curaçao", "official": "Country of Curaçao" },
+		"cca2": "CW",
+		"cca3": "CUW",
+		"capital": ["Willemstad"],
+		"region": "Americas",
+		"subregion": "Caribbean",
+		"population": 155826,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/cw.svg" },
+		"borders": [],
+		"currencies": {
+			"XCG": { "name": "Caribbean guilder", "symbol": "Cg" }
+		},
+		"languages": {
+			"English": "English",
+			"Dutch": "Dutch",
+			"Papiamento": "Papiamento"
+		},
+		"tld": [".cw"]
+	},
+	{
+		"name": { "common": "Cyprus", "official": "Republic of Cyprus" },
+		"cca2": "CY",
+		"cca3": "CYP",
+		"capital": ["Nicosia"],
+		"region": "Europe",
+		"subregion": "Southern Europe",
+		"population": 996600,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/cy.svg" },
+		"borders": [],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "Greek": "Greek", "Turkish": "Turkish" },
+		"tld": [".cy"]
+	},
+	{
+		"name": { "common": "Czechia", "official": "Czech Republic" },
+		"cca2": "CZ",
+		"cca3": "CZE",
+		"capital": ["Prague"],
+		"region": "Europe",
+		"subregion": "Central Europe",
+		"population": 10901776,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/cz.svg" },
+		"borders": ["AUT", "DEU", "POL", "SVK"],
+		"currencies": { "CZK": { "name": "Czech koruna", "symbol": "Kč" } },
+		"languages": { "Czech": "Czech", "Slovak": "Slovak" },
+		"tld": [".cz"]
+	},
+	{
+		"name": { "common": "Denmark", "official": "Kingdom of Denmark" },
+		"cca2": "DK",
+		"cca3": "DNK",
+		"capital": ["Copenhagen"],
+		"region": "Europe",
+		"subregion": "Northern Europe",
+		"population": 6047010,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/dk.svg" },
+		"borders": ["DEU"],
+		"currencies": { "DKK": { "name": "Danish krone", "symbol": "kr" } },
+		"languages": { "Danish": "Danish" },
+		"tld": [".dk"]
+	},
+	{
+		"name": { "common": "Djibouti", "official": "Republic of Djibouti" },
+		"cca2": "DJ",
+		"cca3": "DJI",
+		"capital": ["Djibouti"],
+		"region": "Africa",
+		"subregion": "Eastern Africa",
+		"population": 1066809,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/dj.svg" },
+		"borders": ["ERI", "ETH", "SOM"],
+		"currencies": { "DJF": { "name": "Djiboutian franc", "symbol": "Fr" } },
+		"languages": { "Arabic": "Arabic", "French": "French" },
+		"tld": [".dj"]
+	},
+	{
+		"name": {
+			"common": "Dominica",
+			"official": "Commonwealth of Dominica"
+		},
+		"cca2": "DM",
+		"cca3": "DMA",
+		"capital": ["Roseau"],
+		"region": "Americas",
+		"subregion": "Caribbean",
+		"population": 65375,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/dm.svg" },
+		"borders": [],
+		"currencies": {
+			"XCD": { "name": "Eastern Caribbean dollar", "symbol": "$" }
+		},
+		"languages": { "English": "English" },
+		"tld": [".dm"]
+	},
+	{
+		"name": {
+			"common": "Dominican Republic",
+			"official": "Dominican Republic"
+		},
+		"cca2": "DO",
+		"cca3": "DOM",
+		"capital": ["Santo Domingo"],
+		"region": "Americas",
+		"subregion": "Caribbean",
+		"population": 11532151,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/do.svg" },
+		"borders": ["HTI"],
+		"currencies": { "DOP": { "name": "Dominican peso", "symbol": "$" } },
+		"languages": { "Spanish": "Spanish" },
+		"tld": [".do"]
+	},
+	{
+		"name": {
+			"common": "DRC",
+			"official": "Democratic Republic of the Congo"
+		},
+		"cca2": "CD",
+		"cca3": "COD",
+		"capital": ["Kinshasa"],
+		"region": "Africa",
+		"subregion": "Middle Africa",
+		"population": 116452000,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/cd.svg" },
+		"borders": [
+			"AGO",
+			"BDI",
+			"CAF",
+			"COG",
+			"RWA",
+			"SSD",
+			"TZA",
+			"UGA",
+			"ZMB"
+		],
+		"currencies": { "CDF": { "name": "Congolese franc", "symbol": "FC" } },
+		"languages": {
+			"French": "French",
+			"Kongo": "Kongo",
+			"Lingala": "Lingala",
+			"Luba-Lulua": "Luba-Lulua",
+			"Swahili": "Swahili"
+		},
+		"tld": [".cd"]
+	},
+	{
+		"name": { "common": "Ecuador", "official": "Republic of Ecuador" },
+		"cca2": "EC",
+		"cca3": "ECU",
+		"capital": ["Quito"],
+		"region": "Americas",
+		"subregion": "South America",
+		"population": 18135478,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ec.svg" },
+		"borders": ["COL", "PER"],
+		"currencies": {
+			"USD": { "name": "United States dollar", "symbol": "$" }
+		},
+		"languages": { "Spanish": "Spanish" },
+		"tld": [".ec"]
+	},
+	{
+		"name": { "common": "Egypt", "official": "Arab Republic of Egypt" },
+		"cca2": "EG",
+		"cca3": "EGY",
+		"capital": ["Cairo"],
+		"region": "Africa",
+		"subregion": "Northern Africa",
+		"population": 108613296,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/eg.svg" },
+		"borders": ["ISR", "LBY", "PSE", "SDN"],
+		"currencies": { "EGP": { "name": "Egyptian pound", "symbol": "ج.م" } },
+		"languages": { "Arabic": "Arabic" },
+		"tld": [".eg", ".مصر"]
+	},
+	{
+		"name": {
+			"common": "El Salvador",
+			"official": "Republic of El Salvador"
+		},
+		"cca2": "SV",
+		"cca3": "SLV",
+		"capital": ["San Salvador"],
+		"region": "Americas",
+		"subregion": "Central America",
+		"population": 6029976,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/sv.svg" },
+		"borders": ["GTM", "HND"],
+		"currencies": {
+			"USD": { "name": "United States dollar", "symbol": "$" }
+		},
+		"languages": { "Spanish": "Spanish" },
+		"tld": [".sv"]
+	},
+	{
+		"name": { "common": "England", "official": "England" },
+		"cca2": "",
+		"cca3": "",
+		"capital": ["London"],
+		"region": "Europe",
+		"subregion": "Northern Europe",
+		"population": 56490048,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/gb-eng.svg" },
+		"borders": [],
+		"currencies": { "GBP": { "name": "British pound", "symbol": "£" } },
+		"languages": { "Cornish": "Cornish", "English": "English" },
+		"tld": [".uk"]
+	},
+	{
+		"name": {
+			"common": "Equatorial Guinea",
+			"official": "Republic of Equatorial Guinea"
+		},
+		"cca2": "GQ",
+		"cca3": "GNQ",
+		"capital": ["Malabo"],
+		"region": "Africa",
+		"subregion": "Middle Africa",
+		"population": 1795834,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/gq.svg" },
+		"borders": ["CMR", "GAB"],
+		"currencies": {
+			"XAF": { "name": "Central African CFA franc", "symbol": "Fr" }
+		},
+		"languages": {
+			"French": "French",
+			"Portuguese": "Portuguese",
+			"Spanish": "Spanish"
+		},
+		"tld": [".gq"]
+	},
+	{
+		"name": { "common": "Eritrea", "official": "State of Eritrea" },
+		"cca2": "ER",
+		"cca3": "ERI",
+		"capital": ["Asmara"],
+		"region": "Africa",
+		"subregion": "Eastern Africa",
+		"population": 3682669,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/er.svg" },
+		"borders": ["DJI", "ETH", "SDN"],
+		"currencies": { "ERN": { "name": "Eritrean nakfa", "symbol": "Nfk" } },
+		"languages": {
+			"Arabic": "Arabic",
+			"English": "English",
+			"Tigrinya": "Tigrinya"
+		},
+		"tld": [".er"]
+	},
+	{
+		"name": { "common": "Estonia", "official": "Republic of Estonia" },
+		"cca2": "EE",
+		"cca3": "EST",
+		"capital": ["Tallinn"],
+		"region": "Europe",
+		"subregion": "Northern Europe",
+		"population": 1360745,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ee.svg" },
+		"borders": ["LVA", "RUS"],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "Estonian": "Estonian" },
+		"tld": [".ee"]
+	},
+	{
+		"name": { "common": "Eswatini", "official": "Kingdom of Eswatini" },
+		"cca2": "SZ",
+		"cca3": "SWZ",
+		"capital": ["Mbabane", "Lobamba"],
+		"region": "Africa",
+		"subregion": "Southern Africa",
+		"population": 1235549,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/sz.svg" },
+		"borders": ["MOZ", "ZAF"],
+		"currencies": {
+			"SZL": { "name": "Swazi lilangeni", "symbol": "L" },
+			"ZAR": { "name": "South African rand", "symbol": "R" }
+		},
+		"languages": { "English": "English", "Swazi": "Swazi" },
+		"tld": [".sz"]
+	},
+	{
+		"name": {
+			"common": "Ethiopia",
+			"official": "Federal Democratic Republic of Ethiopia"
+		},
+		"cca2": "ET",
+		"cca3": "ETH",
+		"capital": ["Addis Ababa"],
+		"region": "Africa",
+		"subregion": "Eastern Africa",
+		"population": 111652998,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/et.svg" },
+		"borders": ["DJI", "ERI", "KEN", "SOM", "SSD", "SDN"],
+		"currencies": { "ETB": { "name": "Ethiopian birr", "symbol": "Br" } },
+		"languages": { "Amharic": "Amharic" },
+		"tld": [".et"]
+	},
+	{
+		"name": {
+			"common": "Falkland Islands",
+			"official": "Falkland Islands"
+		},
+		"cca2": "FK",
+		"cca3": "FLK",
+		"capital": ["Stanley"],
+		"region": "Americas",
+		"subregion": "South America",
+		"population": 3662,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/fk.svg" },
+		"borders": [],
+		"currencies": {
+			"FKP": { "name": "Falkland Islands pound", "symbol": "£" }
+		},
+		"languages": { "English": "English" },
+		"tld": [".fk"]
+	},
+	{
+		"name": { "common": "Faroe Islands", "official": "Faroe Islands" },
+		"cca2": "FO",
+		"cca3": "FRO",
+		"capital": ["Tórshavn"],
+		"region": "Europe",
+		"subregion": "Northern Europe",
+		"population": 55466,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/fo.svg" },
+		"borders": [],
+		"currencies": {
+			"DKK": { "name": "Danish krone", "symbol": "kr" },
+			"FOK": { "name": "Faroese króna", "symbol": "kr" }
+		},
+		"languages": { "Danish": "Danish", "Faroese": "Faroese" },
+		"tld": [".fo"]
+	},
+	{
+		"name": { "common": "Fiji", "official": "Republic of Fiji" },
+		"cca2": "FJ",
+		"cca3": "FJI",
+		"capital": ["Suva"],
+		"region": "Oceania",
+		"subregion": "Melanesia",
+		"population": 902623,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/fj.svg" },
+		"borders": [],
+		"currencies": { "FJD": { "name": "Fijian dollar", "symbol": "$" } },
+		"languages": {
+			"English": "English",
+			"Fijian": "Fijian",
+			"Fiji Hindi": "Fiji Hindi"
+		},
+		"tld": [".fj"]
+	},
+	{
+		"name": { "common": "Finland", "official": "Republic of Finland" },
+		"cca2": "FI",
+		"cca3": "FIN",
+		"capital": ["Helsinki"],
+		"region": "Europe",
+		"subregion": "Northern Europe",
+		"population": 5664457,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/fi.svg" },
+		"borders": ["NOR", "SWE", "RUS"],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "Finnish": "Finnish", "Swedish": "Swedish" },
+		"tld": [".fi"]
+	},
+	{
+		"name": { "common": "France", "official": "French Republic" },
+		"cca2": "FR",
+		"cca3": "FRA",
+		"capital": ["Paris"],
+		"region": "Europe",
+		"subregion": "Western Europe",
+		"population": 69081996,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/fr.svg" },
+		"borders": ["AND", "BEL", "DEU", "ITA", "LUX", "MCO", "ESP", "CHE"],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "French": "French" },
+		"tld": [".fr"]
+	},
+	{
+		"name": { "common": "French Guiana", "official": "Guiana" },
+		"cca2": "GF",
+		"cca3": "GUF",
+		"capital": ["Cayenne"],
+		"region": "Americas",
+		"subregion": "South America",
+		"population": 254541,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/gf.svg" },
+		"borders": ["BRA", "SUR"],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "French": "French" },
+		"tld": [".gf"]
+	},
+	{
+		"name": {
+			"common": "French Polynesia",
+			"official": "French Polynesia"
+		},
+		"cca2": "PF",
+		"cca3": "PYF",
+		"capital": ["Papeetē"],
+		"region": "Oceania",
+		"subregion": "Polynesia",
+		"population": 278786,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/pf.svg" },
+		"borders": [],
+		"currencies": { "XPF": { "name": "CFP franc", "symbol": "₣" } },
+		"languages": { "French": "French" },
+		"tld": [".pf"]
+	},
+	{
+		"name": {
+			"common": "French Southern and Antarctic Lands",
+			"official": "Territory of the French Southern and Antarctic Lands"
+		},
+		"cca2": "TF",
+		"cca3": "ATF",
+		"capital": ["Port-aux-Français"],
+		"region": "Antarctic",
+		"subregion": "",
+		"population": 400,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/tf.svg" },
+		"borders": [],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "French": "French" },
+		"tld": [".tf"]
+	},
+	{
+		"name": { "common": "Gabon", "official": "Gabonese Republic" },
+		"cca2": "GA",
+		"cca3": "GAB",
+		"capital": ["Libreville"],
+		"region": "Africa",
+		"subregion": "Middle Africa",
+		"population": 2469296,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ga.svg" },
+		"borders": ["CMR", "COG", "GNQ"],
+		"currencies": {
+			"XAF": { "name": "Central African CFA franc", "symbol": "Fr" }
+		},
+		"languages": { "French": "French" },
+		"tld": [".ga"]
+	},
+	{
+		"name": { "common": "Gambia", "official": "Republic of the Gambia" },
+		"cca2": "GM",
+		"cca3": "GMB",
+		"capital": ["Banjul"],
+		"region": "Africa",
+		"subregion": "Western Africa",
+		"population": 2422712,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/gm.svg" },
+		"borders": ["SEN"],
+		"currencies": { "GMD": { "name": "Gambian dalasi", "symbol": "D" } },
+		"languages": { "English": "English" },
+		"tld": [".gm"]
+	},
+	{
+		"name": { "common": "Georgia", "official": "Georgia" },
+		"cca2": "GE",
+		"cca3": "GEO",
+		"capital": ["Tbilisi"],
+		"region": "Asia",
+		"subregion": "Western Asia",
+		"population": 3657000,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ge.svg" },
+		"borders": ["ARM", "AZE", "RUS", "TUR"],
+		"currencies": { "GEL": { "name": "Georgian lari", "symbol": "₾" } },
+		"languages": { "Georgian": "Georgian" },
+		"tld": [".ge"]
+	},
+	{
+		"name": {
+			"common": "Germany",
+			"official": "Federal Republic of Germany"
+		},
+		"cca2": "DE",
+		"cca3": "DEU",
+		"capital": ["Berlin"],
+		"region": "Europe",
+		"subregion": "Western Europe",
+		"population": 83298787,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/de.svg" },
+		"borders": [
+			"AUT",
+			"BEL",
+			"CZE",
+			"DNK",
+			"FRA",
+			"LUX",
+			"NLD",
+			"POL",
+			"CHE"
+		],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "German": "German" },
+		"tld": [".de"]
+	},
+	{
+		"name": { "common": "Ghana", "official": "Republic of Ghana" },
+		"cca2": "GH",
+		"cca3": "GHA",
+		"capital": ["Accra"],
+		"region": "Africa",
+		"subregion": "Western Africa",
+		"population": 34378768,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/gh.svg" },
+		"borders": ["BFA", "CIV", "TGO"],
+		"currencies": { "GHS": { "name": "Ghanaian cedi", "symbol": "₵" } },
+		"languages": { "English": "English" },
+		"tld": [".gh"]
+	},
+	{
+		"name": { "common": "Gibraltar", "official": "Gibraltar" },
+		"cca2": "GI",
+		"cca3": "GIB",
+		"capital": ["Gibraltar"],
+		"region": "Europe",
+		"subregion": "Southern Europe",
+		"population": 38196,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/gi.svg" },
+		"borders": ["ESP"],
+		"currencies": { "GIP": { "name": "Gibraltar pound", "symbol": "£" } },
+		"languages": { "English": "English" },
+		"tld": [".gi"]
+	},
+	{
+		"name": { "common": "Greece", "official": "Hellenic Republic" },
+		"cca2": "GR",
+		"cca3": "GRC",
+		"capital": ["Athens"],
+		"region": "Europe",
+		"subregion": "Southern Europe",
+		"population": 10366742,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/gr.svg" },
+		"borders": ["ALB", "BGR", "TUR", "MKD"],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "Greek": "Greek" },
+		"tld": [".gr"]
+	},
+	{
+		"name": { "common": "Greenland", "official": "Greenland" },
+		"cca2": "GL",
+		"cca3": "GRL",
+		"capital": ["Nuuk"],
+		"region": "Americas",
+		"subregion": "North America",
+		"population": 56853,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/gl.svg" },
+		"borders": [],
+		"currencies": { "DKK": { "name": "Danish krone", "symbol": "kr" } },
+		"languages": { "Greenlandic": "Greenlandic" },
+		"tld": [".gl"]
+	},
+	{
+		"name": { "common": "Grenada", "official": "Grenada" },
+		"cca2": "GD",
+		"cca3": "GRD",
+		"capital": ["St. George's"],
+		"region": "Americas",
+		"subregion": "Caribbean",
+		"population": 109021,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/gd.svg" },
+		"borders": [],
+		"currencies": {
+			"XCD": { "name": "Eastern Caribbean dollar", "symbol": "$" }
+		},
+		"languages": { "English": "English" },
+		"tld": [".gd"]
+	},
+	{
+		"name": { "common": "Guadeloupe", "official": "Guadeloupe" },
+		"cca2": "GP",
+		"cca3": "GLP",
+		"capital": ["Basse-Terre"],
+		"region": "Americas",
+		"subregion": "Caribbean",
+		"population": 378561,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/gp.svg" },
+		"borders": [],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "French": "French" },
+		"tld": [".gp"]
+	},
+	{
+		"name": { "common": "Guam", "official": "Guam" },
+		"cca2": "GU",
+		"cca3": "GUM",
+		"capital": ["Hagåtña"],
+		"region": "Oceania",
+		"subregion": "Micronesia",
+		"population": 153836,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/gu.svg" },
+		"borders": [],
+		"currencies": {
+			"USD": { "name": "United States dollar", "symbol": "$" }
+		},
+		"languages": {
+			"Chamorro": "Chamorro",
+			"English": "English",
+			"Spanish": "Spanish"
+		},
+		"tld": [".gu"]
+	},
+	{
+		"name": { "common": "Guatemala", "official": "Republic of Guatemala" },
+		"cca2": "GT",
+		"cca3": "GTM",
+		"capital": ["Guatemala City"],
+		"region": "Americas",
+		"subregion": "Central America",
+		"population": 18406359,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/gt.svg" },
+		"borders": ["BLZ", "SLV", "HND", "MEX"],
+		"currencies": {
+			"GTQ": { "name": "Guatemalan quetzal", "symbol": "Q" }
+		},
+		"languages": { "Spanish": "Spanish" },
+		"tld": [".gt"]
+	},
+	{
+		"name": { "common": "Guernsey", "official": "Bailiwick of Guernsey" },
+		"cca2": "GG",
+		"cca3": "GGY",
+		"capital": ["St. Peter Port"],
+		"region": "Europe",
+		"subregion": "Northern Europe",
+		"population": 64781,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/gg.svg" },
+		"borders": [],
+		"currencies": {
+			"GBP": { "name": "British pound", "symbol": "£" },
+			"GGP": { "name": "Guernsey pound", "symbol": "£" }
+		},
+		"languages": {
+			"English": "English",
+			"French": "French",
+			"Norman": "Norman"
+		},
+		"tld": [".gg"]
+	},
+	{
+		"name": { "common": "Guinea", "official": "Republic of Guinea" },
+		"cca2": "GN",
+		"cca3": "GIN",
+		"capital": ["Conakry"],
+		"region": "Africa",
+		"subregion": "Western Africa",
+		"population": 17521167,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/gn.svg" },
+		"borders": ["CIV", "GNB", "LBR", "MLI", "SEN", "SLE"],
+		"currencies": { "GNF": { "name": "Guinean franc", "symbol": "Fr" } },
+		"languages": { "French": "French" },
+		"tld": [".gn"]
+	},
+	{
+		"name": {
+			"common": "Guinea-Bissau",
+			"official": "Republic of Guinea-Bissau"
+		},
+		"cca2": "GW",
+		"cca3": "GNB",
+		"capital": ["Bissau"],
+		"region": "Africa",
+		"subregion": "Western Africa",
+		"population": 1890252,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/gw.svg" },
+		"borders": ["GIN", "SEN"],
+		"currencies": {
+			"XOF": { "name": "West African CFA franc", "symbol": "Fr" }
+		},
+		"languages": {
+			"Portuguese": "Portuguese",
+			"Upper Guinea Crioulo": "Upper Guinea Crioulo"
+		},
+		"tld": [".gw"]
+	},
+	{
+		"name": {
+			"common": "Guyana",
+			"official": "Co-operative Republic of Guyana"
+		},
+		"cca2": "GY",
+		"cca3": "GUY",
+		"capital": ["Georgetown"],
+		"region": "Americas",
+		"subregion": "South America",
+		"population": 956044,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/gy.svg" },
+		"borders": ["BRA", "SUR", "VEN"],
+		"currencies": { "GYD": { "name": "Guyanese dollar", "symbol": "$" } },
+		"languages": { "English": "English" },
+		"tld": [".gy"]
+	},
+	{
+		"name": { "common": "Haiti", "official": "Republic of Haiti" },
+		"cca2": "HT",
+		"cca3": "HTI",
+		"capital": ["Port-au-Prince"],
+		"region": "Americas",
+		"subregion": "Caribbean",
+		"population": 11867032,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ht.svg" },
+		"borders": ["DOM"],
+		"currencies": { "HTG": { "name": "Haitian gourde", "symbol": "G" } },
+		"languages": { "French": "French", "Haitian Creole": "Haitian Creole" },
+		"tld": [".ht"]
+	},
+	{
+		"name": {
+			"common": "Heard Island and McDonald Islands",
+			"official": "Heard Island and McDonald Islands"
+		},
+		"cca2": "HM",
+		"cca3": "HMD",
+		"capital": [],
+		"region": "Antarctic",
+		"subregion": "",
+		"population": 0,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/hm.svg" },
+		"borders": [],
+		"languages": { "English": "English" },
+		"tld": [".hm", ".aq"]
+	},
+	{
+		"name": { "common": "Honduras", "official": "Republic of Honduras" },
+		"cca2": "HN",
+		"cca3": "HND",
+		"capital": ["Tegucigalpa"],
+		"region": "Americas",
+		"subregion": "Central America",
+		"population": 10186738,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/hn.svg" },
+		"borders": ["GTM", "SLV", "NIC"],
+		"currencies": { "HNL": { "name": "Honduran lempira", "symbol": "L" } },
+		"languages": { "Spanish": "Spanish" },
+		"tld": [".hn"]
+	},
+	{
+		"name": {
+			"common": "Hong Kong",
+			"official": "Hong Kong Special Administrative Region of the People's Republic of China"
+		},
+		"cca2": "HK",
+		"cca3": "HKG",
+		"capital": ["City of Victoria"],
+		"region": "Asia",
+		"subregion": "Eastern Asia",
+		"population": 7498100,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/hk.svg" },
+		"borders": ["CHN"],
+		"currencies": { "HKD": { "name": "Hong Kong dollar", "symbol": "$" } },
+		"languages": { "English": "English", "Chinese": "Chinese" },
+		"tld": [".hk", ".香港"]
+	},
+	{
+		"name": { "common": "Hungary", "official": "Hungary" },
+		"cca2": "HU",
+		"cca3": "HUN",
+		"capital": ["Budapest"],
+		"region": "Europe",
+		"subregion": "Central Europe",
+		"population": 9488428,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/hu.svg" },
+		"borders": ["AUT", "HRV", "ROU", "SRB", "SVK", "SVN", "UKR"],
+		"currencies": { "HUF": { "name": "Hungarian forint", "symbol": "Ft" } },
+		"languages": { "Hungarian": "Hungarian" },
+		"tld": [".hu"]
+	},
+	{
+		"name": { "common": "Iceland", "official": "Iceland" },
+		"cca2": "IS",
+		"cca3": "ISL",
+		"capital": ["Reykjavik"],
+		"region": "Europe",
+		"subregion": "Northern Europe",
+		"population": 397710,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/is.svg" },
+		"borders": [],
+		"currencies": { "ISK": { "name": "Icelandic króna", "symbol": "kr" } },
+		"languages": { "Icelandic": "Icelandic" },
+		"tld": [".is"]
+	},
+	{
+		"name": { "common": "India", "official": "Republic of India" },
+		"cca2": "IN",
+		"cca3": "IND",
+		"capital": ["New Delhi"],
+		"region": "Asia",
+		"subregion": "Southern Asia",
+		"population": 1429404000,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/in.svg" },
+		"borders": ["BGD", "BTN", "MMR", "CHN", "NPL", "PAK"],
+		"currencies": { "INR": { "name": "Indian rupee", "symbol": "₹" } },
+		"languages": {
+			"English": "English",
+			"Hindi": "Hindi",
+			"Tamil": "Tamil"
+		},
+		"tld": [".in"]
+	},
+	{
+		"name": { "common": "Indonesia", "official": "Republic of Indonesia" },
+		"cca2": "ID",
+		"cca3": "IDN",
+		"capital": ["Jakarta"],
+		"region": "Asia",
+		"subregion": "South-Eastern Asia",
+		"population": 290125073,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/id.svg" },
+		"borders": ["TLS", "MYS", "PNG"],
+		"currencies": {
+			"IDR": { "name": "Indonesian rupiah", "symbol": "Rp" }
+		},
+		"languages": { "Indonesian": "Indonesian" },
+		"tld": [".id"]
+	},
+	{
+		"name": { "common": "Iran", "official": "Islamic Republic of Iran" },
+		"cca2": "IR",
+		"cca3": "IRN",
+		"capital": ["Tehran"],
+		"region": "Asia",
+		"subregion": "Southern Asia",
+		"population": 87134000,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ir.svg" },
+		"borders": ["AFG", "ARM", "AZE", "IRQ", "PAK", "TUR", "TKM"],
+		"currencies": { "IRR": { "name": "Iranian rial", "symbol": "﷼" } },
+		"languages": { "Persian": "Persian" },
+		"tld": [".ir", "ایران."]
+	},
+	{
+		"name": { "common": "Iraq", "official": "Republic of Iraq" },
+		"cca2": "IQ",
+		"cca3": "IRQ",
+		"capital": ["Baghdad"],
+		"region": "Asia",
+		"subregion": "Western Asia",
+		"population": 46118793,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/iq.svg" },
+		"borders": ["IRN", "JOR", "KWT", "SAU", "SYR", "TUR"],
+		"currencies": { "IQD": { "name": "Iraqi dinar", "symbol": "ع.د" } },
+		"languages": {
+			"Arabic": "Arabic",
+			"Aramaic": "Aramaic",
+			"Central Kurdish": "Central Kurdish"
+		},
+		"tld": [".iq"]
+	},
+	{
+		"name": { "common": "Ireland", "official": "Republic of Ireland" },
+		"cca2": "IE",
+		"cca3": "IRL",
+		"capital": ["Dublin"],
+		"region": "Europe",
+		"subregion": "Northern Europe",
+		"population": 5525600,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ie.svg" },
+		"borders": ["GBR"],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "English": "English", "Irish": "Irish" },
+		"tld": [".ie"]
+	},
+	{
+		"name": { "common": "Isle of Man", "official": "Isle of Man" },
+		"cca2": "IM",
+		"cca3": "IMN",
+		"capital": ["Douglas"],
+		"region": "Europe",
+		"subregion": "Northern Europe",
+		"population": 84975,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/im.svg" },
+		"borders": [],
+		"currencies": {
+			"GBP": { "name": "British pound", "symbol": "£" },
+			"IMP": { "name": "Manx pound", "symbol": "£" }
+		},
+		"languages": { "English": "English", "Manx": "Manx" },
+		"tld": [".im"]
+	},
+	{
+		"name": { "common": "Israel", "official": "State of Israel" },
+		"cca2": "IL",
+		"cca3": "ISR",
+		"capital": ["Jerusalem"],
+		"region": "Asia",
+		"subregion": "Western Asia",
+		"population": 10323000,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/il.svg" },
+		"borders": ["EGY", "JOR", "LBN", "PSE", "SYR"],
+		"currencies": {
+			"ILS": { "name": "Israeli new shekel", "symbol": "₪" }
+		},
+		"languages": { "Arabic": "Arabic", "Hebrew": "Hebrew" },
+		"tld": [".il"]
+	},
+	{
+		"name": { "common": "Italy", "official": "Italian Republic" },
+		"cca2": "IT",
+		"cca3": "ITA",
+		"capital": ["Rome"],
+		"region": "Europe",
+		"subregion": "Southern Europe",
+		"population": 58946570,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/it.svg" },
+		"borders": ["AUT", "FRA", "SMR", "SVN", "CHE", "VAT"],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "Italian": "Italian", "Catalan": "Catalan" },
+		"tld": [".it"]
+	},
+	{
+		"name": {
+			"common": "Ivory Coast",
+			"official": "Republic of Côte d'Ivoire"
+		},
+		"cca2": "CI",
+		"cca3": "CIV",
+		"capital": ["Yamoussoukro"],
+		"region": "Africa",
+		"subregion": "Western Africa",
+		"population": 33293101,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ci.svg" },
+		"borders": ["BFA", "GHA", "GIN", "LBR", "MLI"],
+		"currencies": {
+			"XOF": { "name": "West African CFA franc", "symbol": "Fr" }
+		},
+		"languages": { "French": "French" },
+		"tld": [".ci"]
+	},
+	{
+		"name": { "common": "Jamaica", "official": "Jamaica" },
+		"cca2": "JM",
+		"cca3": "JAM",
+		"capital": ["Kingston"],
+		"region": "Americas",
+		"subregion": "Caribbean",
+		"population": 2774538,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/jm.svg" },
+		"borders": [],
+		"currencies": { "JMD": { "name": "Jamaican dollar", "symbol": "$" } },
+		"languages": {
+			"English": "English",
+			"Jamaican Patois": "Jamaican Patois"
+		},
+		"tld": [".jm"]
+	},
+	{
+		"name": { "common": "Japan", "official": "Japan" },
+		"cca2": "JP",
+		"cca3": "JPN",
+		"capital": ["Tokyo"],
+		"region": "Asia",
+		"subregion": "Eastern Asia",
+		"population": 122430000,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/jp.svg" },
+		"borders": [],
+		"currencies": { "JPY": { "name": "Japanese yen", "symbol": "¥" } },
+		"languages": { "Japanese": "Japanese" },
+		"tld": [".jp", ".みんな"]
+	},
+	{
+		"name": { "common": "Jersey", "official": "Bailiwick of Jersey" },
+		"cca2": "JE",
+		"cca3": "JEY",
+		"capital": ["Saint Helier"],
+		"region": "Europe",
+		"subregion": "Northern Europe",
+		"population": 104540,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/je.svg" },
+		"borders": [],
+		"currencies": {
+			"GBP": { "name": "British pound", "symbol": "£" },
+			"JEP": { "name": "Jersey pound", "symbol": "£" }
+		},
+		"languages": {
+			"English": "English",
+			"French": "French",
+			"Norman": "Norman"
+		},
+		"tld": [".je"]
+	},
+	{
+		"name": {
+			"common": "Jordan",
+			"official": "Hashemite Kingdom of Jordan"
+		},
+		"cca2": "JO",
+		"cca3": "JOR",
+		"capital": ["Amman"],
+		"region": "Asia",
+		"subregion": "Western Asia",
+		"population": 11937000,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/jo.svg" },
+		"borders": ["IRQ", "ISR", "PSE", "SAU", "SYR"],
+		"currencies": { "JOD": { "name": "Jordanian dinar", "symbol": "د.ا" } },
+		"languages": { "Arabic": "Arabic" },
+		"tld": [".jo", "الاردن."]
+	},
+	{
+		"name": {
+			"common": "Kazakhstan",
+			"official": "Republic of Kazakhstan"
+		},
+		"cca2": "KZ",
+		"cca3": "KAZ",
+		"capital": ["Astana"],
+		"region": "Asia",
+		"subregion": "Central Asia",
+		"population": 20633529,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/kz.svg" },
+		"borders": ["CHN", "KGZ", "RUS", "TKM", "UZB"],
+		"currencies": { "KZT": { "name": "Kazakhstani tenge", "symbol": "₸" } },
+		"languages": { "Kazakh": "Kazakh", "Russian": "Russian" },
+		"tld": [".kz", ".қаз"]
+	},
+	{
+		"name": { "common": "Kenya", "official": "Republic of Kenya" },
+		"cca2": "KE",
+		"cca3": "KEN",
+		"capital": ["Nairobi"],
+		"region": "Africa",
+		"subregion": "Eastern Africa",
+		"population": 54227015,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ke.svg" },
+		"borders": ["ETH", "SOM", "SSD", "TZA", "UGA"],
+		"currencies": { "KES": { "name": "Kenyan shilling", "symbol": "Sh" } },
+		"languages": { "English": "English", "Swahili": "Swahili" },
+		"tld": [".ke"]
+	},
+	{
+		"name": {
+			"common": "Kiribati",
+			"official": "Independent and Sovereign Republic of Kiribati"
+		},
+		"cca2": "KI",
+		"cca3": "KIR",
+		"capital": ["South Tarawa"],
+		"region": "Oceania",
+		"subregion": "Micronesia",
+		"population": 120740,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ki.svg" },
+		"borders": [],
+		"currencies": {
+			"AUD": { "name": "Australian dollar", "symbol": "$" },
+			"KID": { "name": "Kiribati dollar", "symbol": "$" }
+		},
+		"languages": { "English": "English", "Gilbertese": "Gilbertese" },
+		"tld": [".ki"]
+	},
+	{
+		"name": { "common": "Kosovo", "official": "Republic of Kosovo" },
+		"cca2": "XK",
+		"cca3": "UNK",
+		"capital": ["Pristina"],
+		"region": "Europe",
+		"subregion": "Southeast Europe",
+		"population": 1582322,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/xk.svg" },
+		"borders": ["ALB", "MKD", "MNE", "SRB"],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "Albanian": "Albanian", "Serbian": "Serbian" },
+		"tld": []
+	},
+	{
+		"name": { "common": "Kuwait", "official": "State of Kuwait" },
+		"cca2": "KW",
+		"cca3": "KWT",
+		"capital": ["Kuwait City"],
+		"region": "Asia",
+		"subregion": "Western Asia",
+		"population": 4691416,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/kw.svg" },
+		"borders": ["IRQ", "SAU"],
+		"currencies": { "KWD": { "name": "Kuwaiti dinar", "symbol": "د.ك" } },
+		"languages": { "Arabic": "Arabic" },
+		"tld": [".kw"]
+	},
+	{
+		"name": { "common": "Kyrgyzstan", "official": "Kyrgyz Republic" },
+		"cca2": "KG",
+		"cca3": "KGZ",
+		"capital": ["Bishkek"],
+		"region": "Asia",
+		"subregion": "Central Asia",
+		"population": 7404300,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/kg.svg" },
+		"borders": ["CHN", "KAZ", "TJK", "UZB"],
+		"currencies": { "KGS": { "name": "Kyrgyzstani som", "symbol": "с" } },
+		"languages": { "Kyrgyz": "Kyrgyz", "Russian": "Russian" },
+		"tld": [".kg"]
+	},
+	{
+		"name": {
+			"common": "Laos",
+			"official": "Lao People's Democratic Republic"
+		},
+		"cca2": "LA",
+		"cca3": "LAO",
+		"capital": ["Vientiane"],
+		"region": "Asia",
+		"subregion": "South-Eastern Asia",
+		"population": 7745000,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/la.svg" },
+		"borders": ["MMR", "KHM", "CHN", "THA", "VNM"],
+		"currencies": { "LAK": { "name": "Lao kip", "symbol": "₭" } },
+		"languages": { "Lao": "Lao" },
+		"tld": [".la"]
+	},
+	{
+		"name": { "common": "Latvia", "official": "Republic of Latvia" },
+		"cca2": "LV",
+		"cca3": "LVA",
+		"capital": ["Riga"],
+		"region": "Europe",
+		"subregion": "Northern Europe",
+		"population": 1828600,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/lv.svg" },
+		"borders": ["BLR", "EST", "LTU", "RUS"],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "Latvian": "Latvian" },
+		"tld": [".lv"]
+	},
+	{
+		"name": { "common": "Lebanon", "official": "Lebanese Republic" },
+		"cca2": "LB",
+		"cca3": "LBN",
+		"capital": ["Beirut"],
+		"region": "Asia",
+		"subregion": "Western Asia",
+		"population": 5897467,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/lb.svg" },
+		"borders": ["ISR", "SYR"],
+		"currencies": { "LBP": { "name": "Lebanese pound", "symbol": "ل.ل" } },
+		"languages": { "Arabic": "Arabic", "French": "French" },
+		"tld": [".lb"]
+	},
+	{
+		"name": { "common": "Lesotho", "official": "Kingdom of Lesotho" },
+		"cca2": "LS",
+		"cca3": "LSO",
+		"capital": ["Maseru"],
+		"region": "Africa",
+		"subregion": "Southern Africa",
+		"population": 2116427,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ls.svg" },
+		"borders": ["ZAF"],
+		"currencies": {
+			"LSL": { "name": "Lesotho loti", "symbol": "L" },
+			"ZAR": { "name": "South African rand", "symbol": "R" }
+		},
+		"languages": { "English": "English", "Sotho": "Sotho" },
+		"tld": [".ls"]
+	},
+	{
+		"name": { "common": "Liberia", "official": "Republic of Liberia" },
+		"cca2": "LR",
+		"cca3": "LBR",
+		"capital": ["Monrovia"],
+		"region": "Africa",
+		"subregion": "Western Africa",
+		"population": 5248621,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/lr.svg" },
+		"borders": ["GIN", "CIV", "SLE"],
+		"currencies": { "LRD": { "name": "Liberian dollar", "symbol": "$" } },
+		"languages": { "English": "English" },
+		"tld": [".lr"]
+	},
+	{
+		"name": { "common": "Libya", "official": "State of Libya" },
+		"cca2": "LY",
+		"cca3": "LBY",
+		"capital": ["Tripoli"],
+		"region": "Africa",
+		"subregion": "Northern Africa",
+		"population": 9328631,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ly.svg" },
+		"borders": ["DZA", "TCD", "EGY", "NER", "SDN", "TUN"],
+		"currencies": { "LYD": { "name": "Libyan dinar", "symbol": "ل.د" } },
+		"languages": { "Arabic": "Arabic" },
+		"tld": [".ly"]
+	},
+	{
+		"name": {
+			"common": "Liechtenstein",
+			"official": "Principality of Liechtenstein"
+		},
+		"cca2": "LI",
+		"cca3": "LIE",
+		"capital": ["Vaduz"],
+		"region": "Europe",
+		"subregion": "Western Europe",
+		"population": 41458,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/li.svg" },
+		"borders": ["AUT", "CHE"],
+		"currencies": { "CHF": { "name": "Swiss franc", "symbol": "Fr" } },
+		"languages": { "German": "German" },
+		"tld": [".li"]
+	},
+	{
+		"name": { "common": "Lithuania", "official": "Republic of Lithuania" },
+		"cca2": "LT",
+		"cca3": "LTU",
+		"capital": ["Vilnius"],
+		"region": "Europe",
+		"subregion": "Northern Europe",
+		"population": 2890874,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/lt.svg" },
+		"borders": ["BLR", "LVA", "POL", "RUS"],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "Lithuanian": "Lithuanian" },
+		"tld": [".lt"]
+	},
+	{
+		"name": {
+			"common": "Luxembourg",
+			"official": "Grand Duchy of Luxembourg"
+		},
+		"cca2": "LU",
+		"cca3": "LUX",
+		"capital": ["Luxembourg"],
+		"region": "Europe",
+		"subregion": "Western Europe",
+		"population": 690959,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/lu.svg" },
+		"borders": ["BEL", "FRA", "DEU"],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": {
+			"German": "German",
+			"French": "French",
+			"Luxembourgish": "Luxembourgish"
+		},
+		"tld": [".lu"]
+	},
+	{
+		"name": {
+			"common": "Macau",
+			"official": "Macao Special Administrative Region of the People's Republic of China"
+		},
+		"cca2": "MO",
+		"cca3": "MAC",
+		"capital": [],
+		"region": "Asia",
+		"subregion": "Eastern Asia",
+		"population": 688000,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/mo.svg" },
+		"borders": ["CHN"],
+		"currencies": { "MOP": { "name": "Macanese pataca", "symbol": "P" } },
+		"languages": { "Portuguese": "Portuguese", "Chinese": "Chinese" },
+		"tld": [".mo"]
+	},
+	{
+		"name": {
+			"common": "Madagascar",
+			"official": "Republic of Madagascar"
+		},
+		"cca2": "MG",
+		"cca3": "MDG",
+		"capital": ["Antananarivo"],
+		"region": "Africa",
+		"subregion": "Eastern Africa",
+		"population": 32658977,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/mg.svg" },
+		"borders": [],
+		"currencies": { "MGA": { "name": "Malagasy ariary", "symbol": "Ar" } },
+		"languages": { "French": "French", "Malagasy": "Malagasy" },
+		"tld": [".mg"]
+	},
+	{
+		"name": { "common": "Malawi", "official": "Republic of Malawi" },
+		"cca2": "MW",
+		"cca3": "MWI",
+		"capital": ["Lilongwe"],
+		"region": "Africa",
+		"subregion": "Eastern Africa",
+		"population": 21201635,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/mw.svg" },
+		"borders": ["MOZ", "TZA", "ZMB"],
+		"currencies": { "MWK": { "name": "Malawian kwacha", "symbol": "MK" } },
+		"languages": { "English": "English", "Chichewa": "Chichewa" },
+		"tld": [".mw"]
+	},
+	{
+		"name": { "common": "Malaysia", "official": "Malaysia" },
+		"cca2": "MY",
+		"cca3": "MYS",
+		"capital": ["Kuala Lumpur"],
+		"region": "Asia",
+		"subregion": "South-Eastern Asia",
+		"population": 34389400,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/my.svg" },
+		"borders": ["BRN", "IDN", "THA"],
+		"currencies": {
+			"MYR": { "name": "Malaysian ringgit", "symbol": "RM" }
+		},
+		"languages": { "English": "English", "Malay": "Malay" },
+		"tld": [".my"]
+	},
+	{
+		"name": { "common": "Maldives", "official": "Republic of Maldives" },
+		"cca2": "MV",
+		"cca3": "MDV",
+		"capital": ["Malé"],
+		"region": "Asia",
+		"subregion": "Southern Asia",
+		"population": 515132,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/mv.svg" },
+		"borders": [],
+		"currencies": {
+			"MVR": { "name": "Maldivian rufiyaa", "symbol": ".ރ" }
+		},
+		"languages": { "Divehi": "Divehi" },
+		"tld": [".mv"]
+	},
+	{
+		"name": { "common": "Mali", "official": "Republic of Mali" },
+		"cca2": "ML",
+		"cca3": "MLI",
+		"capital": ["Bamako"],
+		"region": "Africa",
+		"subregion": "Western Africa",
+		"population": 23929000,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ml.svg" },
+		"borders": ["DZA", "BFA", "GIN", "CIV", "MRT", "NER", "SEN"],
+		"currencies": {
+			"XOF": { "name": "West African CFA franc", "symbol": "Fr" }
+		},
+		"languages": { "French": "French" },
+		"tld": [".ml"]
+	},
+	{
+		"name": { "common": "Malta", "official": "Republic of Malta" },
+		"cca2": "MT",
+		"cca3": "MLT",
+		"capital": ["Valletta"],
+		"region": "Europe",
+		"subregion": "Southern Europe",
+		"population": 588254,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/mt.svg" },
+		"borders": [],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "English": "English", "Maltese": "Maltese" },
+		"tld": [".mt"]
+	},
+	{
+		"name": {
+			"common": "Marshall Islands",
+			"official": "Republic of the Marshall Islands"
+		},
+		"cca2": "MH",
+		"cca3": "MHL",
+		"capital": ["Majuro"],
+		"region": "Oceania",
+		"subregion": "Micronesia",
+		"population": 37548,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/mh.svg" },
+		"borders": [],
+		"currencies": {
+			"USD": { "name": "United States dollar", "symbol": "$" }
+		},
+		"languages": { "English": "English", "Marshallese": "Marshallese" },
+		"tld": [".mh"]
+	},
+	{
+		"name": { "common": "Martinique", "official": "Martinique" },
+		"cca2": "MQ",
+		"cca3": "MTQ",
+		"capital": ["Fort-de-France"],
+		"region": "Americas",
+		"subregion": "Caribbean",
+		"population": 349925,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/mq.svg" },
+		"borders": [],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "French": "French" },
+		"tld": [".mq"]
+	},
+	{
+		"name": {
+			"common": "Mauritania",
+			"official": "Islamic Republic of Mauritania"
+		},
+		"cca2": "MR",
+		"cca3": "MRT",
+		"capital": ["Nouakchott"],
+		"region": "Africa",
+		"subregion": "Western Africa",
+		"population": 4927532,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/mr.svg" },
+		"borders": ["DZA", "MLI", "SEN", "ESH"],
+		"currencies": {
+			"MRU": { "name": "Mauritanian ouguiya", "symbol": "UM" }
+		},
+		"languages": { "Arabic": "Arabic" },
+		"tld": [".mr"]
+	},
+	{
+		"name": { "common": "Mauritius", "official": "Republic of Mauritius" },
+		"cca2": "MU",
+		"cca3": "MUS",
+		"capital": ["Port Louis"],
+		"region": "Africa",
+		"subregion": "Eastern Africa",
+		"population": 1240316,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/mu.svg" },
+		"borders": [],
+		"currencies": { "MUR": { "name": "Mauritian rupee", "symbol": "₨" } },
+		"languages": {
+			"English": "English",
+			"French": "French",
+			"Mauritian Creole": "Mauritian Creole"
+		},
+		"tld": [".mu"]
+	},
+	{
+		"name": { "common": "Mayotte", "official": "Department of Mayotte" },
+		"cca2": "YT",
+		"cca3": "MYT",
+		"capital": ["Mamoudzou"],
+		"region": "Africa",
+		"subregion": "Eastern Africa",
+		"population": 320901,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/yt.svg" },
+		"borders": [],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "French": "French" },
+		"tld": [".yt"]
+	},
+	{
+		"name": { "common": "Mexico", "official": "United Mexican States" },
+		"cca2": "MX",
+		"cca3": "MEX",
+		"capital": ["Mexico City"],
+		"region": "Americas",
+		"subregion": "North America",
+		"population": 131231919,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/mx.svg" },
+		"borders": ["BLZ", "GTM", "USA"],
+		"currencies": { "MXN": { "name": "Mexican peso", "symbol": "$" } },
+		"languages": { "Spanish": "Spanish" },
+		"tld": [".mx"]
+	},
+	{
+		"name": {
+			"common": "Micronesia",
+			"official": "Federated States of Micronesia"
+		},
+		"cca2": "FM",
+		"cca3": "FSM",
+		"capital": ["Palikir"],
+		"region": "Oceania",
+		"subregion": "Micronesia",
+		"population": 75817,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/fm.svg" },
+		"borders": [],
+		"currencies": {
+			"USD": { "name": "United States dollar", "symbol": "$" }
+		},
+		"languages": { "English": "English" },
+		"tld": [".fm"]
+	},
+	{
+		"name": { "common": "Moldova", "official": "Republic of Moldova" },
+		"cca2": "MD",
+		"cca3": "MDA",
+		"capital": ["Chișinău"],
+		"region": "Europe",
+		"subregion": "Eastern Europe",
+		"population": 2365600,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/md.svg" },
+		"borders": ["ROU", "UKR"],
+		"currencies": { "MDL": { "name": "Moldovan leu", "symbol": "L" } },
+		"languages": { "Romanian": "Romanian" },
+		"tld": [".md"]
+	},
+	{
+		"name": { "common": "Monaco", "official": "Principality of Monaco" },
+		"cca2": "MC",
+		"cca3": "MCO",
+		"capital": ["Monaco"],
+		"region": "Europe",
+		"subregion": "Western Europe",
+		"population": 38857,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/mc.svg" },
+		"borders": ["FRA"],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "French": "French" },
+		"tld": [".mc"]
+	},
+	{
+		"name": { "common": "Mongolia", "official": "Mongolia" },
+		"cca2": "MN",
+		"cca3": "MNG",
+		"capital": ["Ulan Bator"],
+		"region": "Asia",
+		"subregion": "Eastern Asia",
+		"population": 3591120,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/mn.svg" },
+		"borders": ["CHN", "RUS"],
+		"currencies": { "MNT": { "name": "Mongolian tögrög", "symbol": "₮" } },
+		"languages": { "Mongolian": "Mongolian" },
+		"tld": [".mn"]
+	},
+	{
+		"name": { "common": "Montenegro", "official": "Montenegro" },
+		"cca2": "ME",
+		"cca3": "MNE",
+		"capital": ["Podgorica"],
+		"region": "Europe",
+		"subregion": "Southeast Europe",
+		"population": 622902,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/me.svg" },
+		"borders": ["ALB", "BIH", "HRV", "UNK", "SRB"],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "Montenegrin": "Montenegrin" },
+		"tld": [".me"]
+	},
+	{
+		"name": { "common": "Montserrat", "official": "Montserrat" },
+		"cca2": "MS",
+		"cca3": "MSR",
+		"capital": ["Plymouth"],
+		"region": "Americas",
+		"subregion": "Caribbean",
+		"population": 4386,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ms.svg" },
+		"borders": [],
+		"currencies": {
+			"XCD": { "name": "Eastern Caribbean dollar", "symbol": "$" }
+		},
+		"languages": { "English": "English" },
+		"tld": [".ms"]
+	},
+	{
+		"name": { "common": "Morocco", "official": "Kingdom of Morocco" },
+		"cca2": "MA",
+		"cca3": "MAR",
+		"capital": ["Rabat"],
+		"region": "Africa",
+		"subregion": "Northern Africa",
+		"population": 37254695,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ma.svg" },
+		"borders": ["DZA", "ESH", "ESP"],
+		"currencies": {
+			"MAD": { "name": "Moroccan dirham", "symbol": "د.م." }
+		},
+		"languages": {
+			"Arabic": "Arabic",
+			"Standard Moroccan Tamazight": "Standard Moroccan Tamazight"
+		},
+		"tld": [".ma", "المغرب."]
+	},
+	{
+		"name": {
+			"common": "Mozambique",
+			"official": "Republic of Mozambique"
+		},
+		"cca2": "MZ",
+		"cca3": "MOZ",
+		"capital": ["Maputo"],
+		"region": "Africa",
+		"subregion": "Eastern Africa",
+		"population": 34958973,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/mz.svg" },
+		"borders": ["MWI", "ZAF", "SWZ", "TZA", "ZMB", "ZWE"],
+		"currencies": {
+			"MZN": { "name": "Mozambican metical", "symbol": "MT" }
+		},
+		"languages": { "Portuguese": "Portuguese" },
+		"tld": [".mz"]
+	},
+	{
+		"name": {
+			"common": "Myanmar",
+			"official": "Republic of the Union of Myanmar"
+		},
+		"cca2": "MM",
+		"cca3": "MMR",
+		"capital": ["Naypyidaw"],
+		"region": "Asia",
+		"subregion": "South-Eastern Asia",
+		"population": 51375327,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/mm.svg" },
+		"borders": ["BGD", "CHN", "IND", "LAO", "THA"],
+		"currencies": { "MMK": { "name": "Burmese kyat", "symbol": "Ks" } },
+		"languages": { "Burmese": "Burmese" },
+		"tld": [".mm"]
+	},
+	{
+		"name": { "common": "Namibia", "official": "Republic of Namibia" },
+		"cca2": "NA",
+		"cca3": "NAM",
+		"capital": ["Windhoek"],
+		"region": "Africa",
+		"subregion": "Southern Africa",
+		"population": 3022401,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/na.svg" },
+		"borders": ["AGO", "BWA", "ZAF", "ZMB"],
+		"currencies": {
+			"NAD": { "name": "Namibian dollar", "symbol": "$" },
+			"ZAR": { "name": "South African rand", "symbol": "R" }
+		},
+		"languages": {
+			"Afrikaans": "Afrikaans",
+			"German": "German",
+			"English": "English",
+			"Herero": "Herero",
+			"Hai‖om": "Hai‖om",
+			"Kwangali": "Kwangali",
+			"Lozi": "Lozi",
+			"Ndonga": "Ndonga",
+			"Tswana": "Tswana"
+		},
+		"tld": [".na"]
+	},
+	{
+		"name": { "common": "Naoero", "official": "Republic of Naoero" },
+		"cca2": "NR",
+		"cca3": "NRU",
+		"capital": ["Yaren"],
+		"region": "Oceania",
+		"subregion": "Micronesia",
+		"population": 11680,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/nr.svg" },
+		"borders": [],
+		"currencies": { "AUD": { "name": "Australian dollar", "symbol": "$" } },
+		"languages": { "English": "English", "Nauruan": "Nauruan" },
+		"tld": [".nr"]
+	},
+	{
+		"name": {
+			"common": "Nepal",
+			"official": "Federal Democratic Republic of Nepal"
+		},
+		"cca2": "NP",
+		"cca3": "NPL",
+		"capital": ["Kathmandu"],
+		"region": "Asia",
+		"subregion": "Southern Asia",
+		"population": 30034040,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/np.svg" },
+		"borders": ["CHN", "IND"],
+		"currencies": { "NPR": { "name": "Nepalese rupee", "symbol": "₨" } },
+		"languages": { "Nepali": "Nepali" },
+		"tld": [".np"]
+	},
+	{
+		"name": {
+			"common": "Netherlands",
+			"official": "Kingdom of the Netherlands"
+		},
+		"cca2": "NL",
+		"cca3": "NLD",
+		"capital": ["Amsterdam"],
+		"region": "Europe",
+		"subregion": "Western Europe",
+		"population": 18192693,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/nl.svg" },
+		"borders": ["BEL", "DEU"],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "Dutch": "Dutch" },
+		"tld": [".nl"]
+	},
+	{
+		"name": { "common": "New Caledonia", "official": "New Caledonia" },
+		"cca2": "NC",
+		"cca3": "NCL",
+		"capital": ["Nouméa"],
+		"region": "Oceania",
+		"subregion": "Melanesia",
+		"population": 264596,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/nc.svg" },
+		"borders": [],
+		"currencies": { "XPF": { "name": "CFP franc", "symbol": "₣" } },
+		"languages": { "French": "French" },
+		"tld": [".nc"]
+	},
+	{
+		"name": { "common": "New Zealand", "official": "New Zealand" },
+		"cca2": "NZ",
+		"cca3": "NZL",
+		"capital": ["Wellington"],
+		"region": "Oceania",
+		"subregion": "Australia and New Zealand",
+		"population": 4993923,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/nz.svg" },
+		"borders": [],
+		"currencies": {
+			"NZD": { "name": "New Zealand dollar", "symbol": "$" }
+		},
+		"languages": {
+			"English": "English",
+			"Maori": "Maori",
+			"New Zealand Sign Language": "New Zealand Sign Language"
+		},
+		"tld": [".nz"]
+	},
+	{
+		"name": { "common": "Nicaragua", "official": "Republic of Nicaragua" },
+		"cca2": "NI",
+		"cca3": "NIC",
+		"capital": ["Managua"],
+		"region": "Americas",
+		"subregion": "Central America",
+		"population": 6874748,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ni.svg" },
+		"borders": ["CRI", "HND"],
+		"currencies": {
+			"NIO": { "name": "Nicaraguan córdoba", "symbol": "C$" }
+		},
+		"languages": { "Spanish": "Spanish" },
+		"tld": [".ni"]
+	},
+	{
+		"name": { "common": "Niger", "official": "Republic of Niger" },
+		"cca2": "NE",
+		"cca3": "NER",
+		"capital": ["Niamey"],
+		"region": "Africa",
+		"subregion": "Western Africa",
+		"population": 27522750,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ne.svg" },
+		"borders": ["DZA", "BEN", "BFA", "TCD", "LBY", "MLI", "NGA"],
+		"currencies": {
+			"XOF": { "name": "West African CFA franc", "symbol": "Fr" }
+		},
+		"languages": { "French": "French" },
+		"tld": [".ne"]
+	},
+	{
+		"name": {
+			"common": "Nigeria",
+			"official": "Federal Republic of Nigeria"
+		},
+		"cca2": "NG",
+		"cca3": "NGA",
+		"capital": ["Abuja"],
+		"region": "Africa",
+		"subregion": "Western Africa",
+		"population": 223800000,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ng.svg" },
+		"borders": ["BEN", "CMR", "TCD", "NER"],
+		"currencies": { "NGN": { "name": "Nigerian naira", "symbol": "₦" } },
+		"languages": { "English": "English" },
+		"tld": [".ng"]
+	},
+	{
+		"name": { "common": "Niue", "official": "Niue" },
+		"cca2": "NU",
+		"cca3": "NIU",
+		"capital": ["Alofi"],
+		"region": "Oceania",
+		"subregion": "Polynesia",
+		"population": 1681,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/nu.svg" },
+		"borders": [],
+		"currencies": {
+			"NZD": { "name": "New Zealand dollar", "symbol": "$" }
+		},
+		"languages": { "English": "English", "Niuean": "Niuean" },
+		"tld": [".nu"]
+	},
+	{
+		"name": {
+			"common": "Norfolk Island",
+			"official": "Territory of Norfolk Island"
+		},
+		"cca2": "NF",
+		"cca3": "NFK",
+		"capital": ["Kingston"],
+		"region": "Oceania",
+		"subregion": "Australia and New Zealand",
+		"population": 2188,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/nf.svg" },
+		"borders": [],
+		"currencies": { "AUD": { "name": "Australian dollar", "symbol": "$" } },
+		"languages": { "English": "English", "Norfuk": "Norfuk" },
+		"tld": [".nf"]
+	},
+	{
+		"name": {
+			"common": "North Korea",
+			"official": "Democratic People's Republic of Korea"
+		},
+		"cca2": "KP",
+		"cca3": "PRK",
+		"capital": ["Pyongyang"],
+		"region": "Asia",
+		"subregion": "Eastern Asia",
+		"population": 25950000,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/kp.svg" },
+		"borders": ["CHN", "KOR", "RUS"],
+		"currencies": { "KPW": { "name": "North Korean won", "symbol": "₩" } },
+		"languages": { "Korean": "Korean" },
+		"tld": [".kp"]
+	},
+	{
+		"name": {
+			"common": "North Macedonia",
+			"official": "Republic of North Macedonia"
+		},
+		"cca2": "MK",
+		"cca3": "MKD",
+		"capital": ["Skopje"],
+		"region": "Europe",
+		"subregion": "Southeast Europe",
+		"population": 1836713,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/mk.svg" },
+		"borders": ["ALB", "BGR", "GRC", "UNK", "SRB"],
+		"currencies": {
+			"MKD": { "name": "Macedonian denar", "symbol": "den" }
+		},
+		"languages": { "Macedonian": "Macedonian" },
+		"tld": [".mk"]
+	},
+	{
+		"name": {
+			"common": "Northern Cyprus",
+			"official": "Turkish Republic of Northern Cyprus"
+		},
+		"cca2": "",
+		"cca3": "",
+		"capital": ["North Nicosia"],
+		"region": "Europe",
+		"subregion": "Southern Europe",
+		"population": 382836,
+		"flags": {
+			"svg": "https://flags.restcountries.com/v5/svg/northern-cyprus.svg"
+		},
+		"borders": ["CYP"],
+		"currencies": { "TRY": { "name": "Turkish lira", "symbol": "₺" } },
+		"languages": { "Turkish": "Turkish" },
+		"tld": []
+	},
+	{
+		"name": {
+			"common": "Northern Ireland",
+			"official": "Northern Ireland"
+		},
+		"cca2": "",
+		"cca3": "",
+		"capital": ["Belfast"],
+		"region": "Europe",
+		"subregion": "Northern Europe",
+		"population": 1903175,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/gb-nir.svg" },
+		"borders": ["IRL"],
+		"currencies": { "GBP": { "name": "British pound", "symbol": "£" } },
+		"languages": {
+			"English": "English",
+			"Irish": "Irish",
+			"Ulster Scots": "Ulster Scots"
+		},
+		"tld": [".uk"]
+	},
+	{
+		"name": {
+			"common": "Northern Mariana Islands",
+			"official": "Commonwealth of the Northern Mariana Islands"
+		},
+		"cca2": "MP",
+		"cca3": "MNP",
+		"capital": ["Saipan"],
+		"region": "Oceania",
+		"subregion": "Micronesia",
+		"population": 46078,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/mp.svg" },
+		"borders": [],
+		"currencies": {
+			"USD": { "name": "United States dollar", "symbol": "$" }
+		},
+		"languages": {
+			"Carolinian": "Carolinian",
+			"Chamorro": "Chamorro",
+			"English": "English"
+		},
+		"tld": [".mp"]
+	},
+	{
+		"name": { "common": "Norway", "official": "Kingdom of Norway" },
+		"cca2": "NO",
+		"cca3": "NOR",
+		"capital": ["Oslo"],
+		"region": "Europe",
+		"subregion": "Northern Europe",
+		"population": 5646598,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/no.svg" },
+		"borders": ["FIN", "SWE", "RUS"],
+		"currencies": { "NOK": { "name": "Norwegian krone", "symbol": "kr" } },
+		"languages": {
+			"Norwegian Nynorsk": "Norwegian Nynorsk",
+			"Norwegian Bokmål": "Norwegian Bokmål",
+			"Northern Sami": "Northern Sami",
+			"Lule Sami": "Lule Sami",
+			"Southern Sami": "Southern Sami"
+		},
+		"tld": [".no"]
+	},
+	{
+		"name": { "common": "Oman", "official": "Sultanate of Oman" },
+		"cca2": "OM",
+		"cca3": "OMN",
+		"capital": ["Muscat"],
+		"region": "Asia",
+		"subregion": "Western Asia",
+		"population": 5454352,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/om.svg" },
+		"borders": ["SAU", "ARE", "YEM"],
+		"currencies": { "OMR": { "name": "Omani rial", "symbol": "ر.ع." } },
+		"languages": { "Arabic": "Arabic" },
+		"tld": [".om"]
+	},
+	{
+		"name": {
+			"common": "Pakistan",
+			"official": "Islamic Republic of Pakistan"
+		},
+		"cca2": "PK",
+		"cca3": "PAK",
+		"capital": ["Islamabad"],
+		"region": "Asia",
+		"subregion": "Southern Asia",
+		"population": 241499431,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/pk.svg" },
+		"borders": ["AFG", "CHN", "IND", "IRN"],
+		"currencies": { "PKR": { "name": "Pakistani rupee", "symbol": "₨" } },
+		"languages": { "English": "English", "Urdu": "Urdu" },
+		"tld": [".pk"]
+	},
+	{
+		"name": { "common": "Palau", "official": "Republic of Palau" },
+		"cca2": "PW",
+		"cca3": "PLW",
+		"capital": ["Ngerulmud"],
+		"region": "Oceania",
+		"subregion": "Micronesia",
+		"population": 16733,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/pw.svg" },
+		"borders": [],
+		"currencies": {
+			"USD": { "name": "United States dollar", "symbol": "$" }
+		},
+		"languages": { "English": "English", "Palauan": "Palauan" },
+		"tld": [".pw"]
+	},
+	{
+		"name": { "common": "Palestine", "official": "State of Palestine" },
+		"cca2": "PS",
+		"cca3": "PSE",
+		"capital": ["Ramallah", "Jerusalem"],
+		"region": "Asia",
+		"subregion": "Western Asia",
+		"population": 5557096,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ps.svg" },
+		"borders": ["ISR", "EGY", "JOR"],
+		"currencies": {
+			"EGP": { "name": "Egyptian pound", "symbol": "ج.م" },
+			"ILS": { "name": "Israeli new shekel", "symbol": "₪" },
+			"JOD": { "name": "Jordanian dinar", "symbol": "د.ا" }
+		},
+		"languages": { "Arabic": "Arabic" },
+		"tld": [".ps", "فلسطين."]
+	},
+	{
+		"name": { "common": "Panama", "official": "Republic of Panama" },
+		"cca2": "PA",
+		"cca3": "PAN",
+		"capital": ["Panama City"],
+		"region": "Americas",
+		"subregion": "Central America",
+		"population": 4064780,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/pa.svg" },
+		"borders": ["COL", "CRI"],
+		"currencies": {
+			"PAB": { "name": "Panamanian balboa", "symbol": "B/." },
+			"USD": { "name": "United States dollar", "symbol": "$" }
+		},
+		"languages": { "Spanish": "Spanish" },
+		"tld": [".pa"]
+	},
+	{
+		"name": {
+			"common": "Papua New Guinea",
+			"official": "Independent State of Papua New Guinea"
+		},
+		"cca2": "PG",
+		"cca3": "PNG",
+		"capital": ["Port Moresby"],
+		"region": "Oceania",
+		"subregion": "Melanesia",
+		"population": 11781559,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/pg.svg" },
+		"borders": ["IDN"],
+		"currencies": {
+			"PGK": { "name": "Papua New Guinean kina", "symbol": "K" }
+		},
+		"languages": {
+			"English": "English",
+			"Hiri Motu": "Hiri Motu",
+			"Tok Pisin": "Tok Pisin"
+		},
+		"tld": [".pg"]
+	},
+	{
+		"name": { "common": "Paraguay", "official": "Republic of Paraguay" },
+		"cca2": "PY",
+		"cca3": "PRY",
+		"capital": ["Asunción"],
+		"region": "Americas",
+		"subregion": "South America",
+		"population": 6109644,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/py.svg" },
+		"borders": ["ARG", "BOL", "BRA"],
+		"currencies": {
+			"PYG": { "name": "Paraguayan guaraní", "symbol": "₲" }
+		},
+		"languages": { "Guarani": "Guarani", "Spanish": "Spanish" },
+		"tld": [".py"]
+	},
+	{
+		"name": { "common": "Peru", "official": "Republic of Peru" },
+		"cca2": "PE",
+		"cca3": "PER",
+		"capital": ["Lima"],
+		"region": "Americas",
+		"subregion": "South America",
+		"population": 34157732,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/pe.svg" },
+		"borders": ["BOL", "BRA", "CHL", "COL", "ECU"],
+		"currencies": { "PEN": { "name": "Peruvian sol", "symbol": "S/" } },
+		"languages": {
+			"Aymara": "Aymara",
+			"Quechua": "Quechua",
+			"Spanish": "Spanish"
+		},
+		"tld": [".pe"]
+	},
+	{
+		"name": {
+			"common": "Philippines",
+			"official": "Republic of the Philippines"
+		},
+		"cca2": "PH",
+		"cca3": "PHL",
+		"capital": ["Manila"],
+		"region": "Asia",
+		"subregion": "South-Eastern Asia",
+		"population": 114849400,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ph.svg" },
+		"borders": [],
+		"currencies": { "PHP": { "name": "Philippine peso", "symbol": "₱" } },
+		"languages": { "English": "English", "Filipino": "Filipino" },
+		"tld": [".ph"]
+	},
+	{
+		"name": {
+			"common": "Pitcairn Islands",
+			"official": "Pitcairn Group of Islands"
+		},
+		"cca2": "PN",
+		"cca3": "PCN",
+		"capital": ["Adamstown"],
+		"region": "Oceania",
+		"subregion": "Polynesia",
+		"population": 35,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/pn.svg" },
+		"borders": [],
+		"currencies": {
+			"NZD": { "name": "New Zealand dollar", "symbol": "$" }
+		},
+		"languages": { "English": "English" },
+		"tld": [".pn"]
+	},
+	{
+		"name": { "common": "Poland", "official": "Republic of Poland" },
+		"cca2": "PL",
+		"cca3": "POL",
+		"capital": ["Warsaw"],
+		"region": "Europe",
+		"subregion": "Central Europe",
+		"population": 37212000,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/pl.svg" },
+		"borders": ["BLR", "CZE", "DEU", "LTU", "RUS", "SVK", "UKR"],
+		"currencies": { "PLN": { "name": "Polish złoty", "symbol": "zł" } },
+		"languages": { "Polish": "Polish" },
+		"tld": [".pl"]
+	},
+	{
+		"name": { "common": "Portugal", "official": "Portuguese Republic" },
+		"cca2": "PT",
+		"cca3": "PRT",
+		"capital": ["Lisbon"],
+		"region": "Europe",
+		"subregion": "Southern Europe",
+		"population": 11424031,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/pt.svg" },
+		"borders": ["ESP"],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "Portuguese": "Portuguese" },
+		"tld": [".pt"]
+	},
+	{
+		"name": {
+			"common": "Puerto Rico",
+			"official": "Commonwealth of Puerto Rico"
+		},
+		"cca2": "PR",
+		"cca3": "PRI",
+		"capital": ["San Juan"],
+		"region": "Americas",
+		"subregion": "Caribbean",
+		"population": 3175130,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/pr.svg" },
+		"borders": [],
+		"currencies": {
+			"USD": { "name": "United States dollar", "symbol": "$" }
+		},
+		"languages": { "English": "English", "Spanish": "Spanish" },
+		"tld": [".pr"]
+	},
+	{
+		"name": { "common": "Qatar", "official": "State of Qatar" },
+		"cca2": "QA",
+		"cca3": "QAT",
+		"capital": ["Doha"],
+		"region": "Asia",
+		"subregion": "Western Asia",
+		"population": 3370611,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/qa.svg" },
+		"borders": ["SAU"],
+		"currencies": { "QAR": { "name": "Qatari riyal", "symbol": "ر.ق" } },
+		"languages": { "Arabic": "Arabic" },
+		"tld": [".qa", "قطر."]
+	},
+	{
+		"name": { "common": "Réunion", "official": "Réunion Island" },
+		"cca2": "RE",
+		"cca3": "REU",
+		"capital": ["Saint-Denis"],
+		"region": "Africa",
+		"subregion": "Eastern Africa",
+		"population": 840974,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/re.svg" },
+		"borders": [],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "French": "French" },
+		"tld": [".re"]
+	},
+	{
+		"name": { "common": "Romania", "official": "Romania" },
+		"cca2": "RO",
+		"cca3": "ROU",
+		"capital": ["Bucharest"],
+		"region": "Europe",
+		"subregion": "Southeast Europe",
+		"population": 19041322,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ro.svg" },
+		"borders": ["BGR", "HUN", "MDA", "SRB", "UKR"],
+		"currencies": { "RON": { "name": "Romanian leu", "symbol": "lei" } },
+		"languages": { "Romanian": "Romanian" },
+		"tld": [".ro"]
+	},
+	{
+		"name": { "common": "Russia", "official": "Russian Federation" },
+		"cca2": "RU",
+		"cca3": "RUS",
+		"capital": ["Moscow"],
+		"region": "Europe",
+		"subregion": "Eastern Europe",
+		"population": 146028325,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ru.svg" },
+		"borders": [
+			"AZE",
+			"BLR",
+			"CHN",
+			"EST",
+			"FIN",
+			"GEO",
+			"KAZ",
+			"PRK",
+			"LVA",
+			"LTU",
+			"MNG",
+			"NOR",
+			"POL",
+			"UKR"
+		],
+		"currencies": { "RUB": { "name": "Russian ruble", "symbol": "₽" } },
+		"languages": { "Russian": "Russian" },
+		"tld": [".ru", ".su", ".рф"]
+	},
+	{
+		"name": { "common": "Rwanda", "official": "Republic of Rwanda" },
+		"cca2": "RW",
+		"cca3": "RWA",
+		"capital": ["Kigali"],
+		"region": "Africa",
+		"subregion": "Eastern Africa",
+		"population": 14418145,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/rw.svg" },
+		"borders": ["BDI", "COD", "TZA", "UGA"],
+		"currencies": { "RWF": { "name": "Rwandan franc", "symbol": "Fr" } },
+		"languages": {
+			"English": "English",
+			"French": "French",
+			"Kinyarwanda": "Kinyarwanda"
+		},
+		"tld": [".rw"]
+	},
+	{
+		"name": {
+			"common": "Saint Barthélemy",
+			"official": "Collectivity of Saint Barthélemy"
+		},
+		"cca2": "BL",
+		"cca3": "BLM",
+		"capital": ["Gustavia"],
+		"region": "Americas",
+		"subregion": "Caribbean",
+		"population": 4255,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/bl.svg" },
+		"borders": [],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "French": "French" },
+		"tld": [".bl"]
+	},
+	{
+		"name": {
+			"common": "Saint Helena, Ascension and Tristan da Cunha",
+			"official": "Saint Helena, Ascension and Tristan da Cunha"
+		},
+		"cca2": "SH",
+		"cca3": "SHN",
+		"capital": ["Jamestown"],
+		"region": "Africa",
+		"subregion": "Western Africa",
+		"population": 53192,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/sh.svg" },
+		"borders": [],
+		"currencies": {
+			"GBP": { "name": "British pound", "symbol": "£" },
+			"SHP": { "name": "Saint Helena pound", "symbol": "£" }
+		},
+		"languages": { "English": "English" },
+		"tld": [".sh", ".ac"]
+	},
+	{
+		"name": {
+			"common": "Saint Kitts and Nevis",
+			"official": "Federation of Saint Christopher and Nevis"
+		},
+		"cca2": "KN",
+		"cca3": "KNA",
+		"capital": ["Basseterre"],
+		"region": "Americas",
+		"subregion": "Caribbean",
+		"population": 54338,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/kn.svg" },
+		"borders": [],
+		"currencies": {
+			"XCD": { "name": "Eastern Caribbean dollar", "symbol": "$" }
+		},
+		"languages": { "English": "English" },
+		"tld": [".kn"]
+	},
+	{
+		"name": { "common": "Saint Lucia", "official": "Saint Lucia" },
+		"cca2": "LC",
+		"cca3": "LCA",
+		"capital": ["Castries"],
+		"region": "Americas",
+		"subregion": "Caribbean",
+		"population": 184100,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/lc.svg" },
+		"borders": [],
+		"currencies": {
+			"XCD": { "name": "Eastern Caribbean dollar", "symbol": "$" }
+		},
+		"languages": { "English": "English" },
+		"tld": [".lc"]
+	},
+	{
+		"name": { "common": "Saint Martin", "official": "Saint Martin" },
+		"cca2": "MF",
+		"cca3": "MAF",
+		"capital": ["Marigot"],
+		"region": "Americas",
+		"subregion": "Caribbean",
+		"population": 38659,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/mf.svg" },
+		"borders": ["SXM"],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "French": "French" },
+		"tld": [".fr", ".gp"]
+	},
+	{
+		"name": {
+			"common": "Saint Pierre and Miquelon",
+			"official": "Saint Pierre and Miquelon"
+		},
+		"cca2": "PM",
+		"cca3": "SPM",
+		"capital": ["Saint-Pierre"],
+		"region": "Americas",
+		"subregion": "North America",
+		"population": 5790,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/pm.svg" },
+		"borders": [],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "French": "French" },
+		"tld": [".pm"]
+	},
+	{
+		"name": {
+			"common": "Saint Vincent and the Grenadines",
+			"official": "Saint Vincent and the Grenadines"
+		},
+		"cca2": "VC",
+		"cca3": "VCT",
+		"capital": ["Kingstown"],
+		"region": "Americas",
+		"subregion": "Caribbean",
+		"population": 109296,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/vc.svg" },
+		"borders": [],
+		"currencies": {
+			"XCD": { "name": "Eastern Caribbean dollar", "symbol": "$" }
+		},
+		"languages": { "English": "English" },
+		"tld": [".vc"]
+	},
+	{
+		"name": { "common": "Samoa", "official": "Independent State of Samoa" },
+		"cca2": "WS",
+		"cca3": "WSM",
+		"capital": ["Apia"],
+		"region": "Oceania",
+		"subregion": "Polynesia",
+		"population": 205557,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ws.svg" },
+		"borders": [],
+		"currencies": { "WST": { "name": "Samoan tālā", "symbol": "T" } },
+		"languages": { "English": "English", "Samoan": "Samoan" },
+		"tld": [".ws"]
+	},
+	{
+		"name": {
+			"common": "San Marino",
+			"official": "Republic of San Marino"
+		},
+		"cca2": "SM",
+		"cca3": "SMR",
+		"capital": ["City of San Marino"],
+		"region": "Europe",
+		"subregion": "Southern Europe",
+		"population": 33605,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/sm.svg" },
+		"borders": ["ITA"],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "Italian": "Italian" },
+		"tld": [".sm"]
+	},
+	{
+		"name": {
+			"common": "São Tomé and Príncipe",
+			"official": "Democratic Republic of São Tomé and Príncipe"
+		},
+		"cca2": "ST",
+		"cca3": "STP",
+		"capital": ["São Tomé"],
+		"region": "Africa",
+		"subregion": "Middle Africa",
+		"population": 220372,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/st.svg" },
+		"borders": [],
+		"currencies": {
+			"STN": { "name": "São Tomé and Príncipe dobra", "symbol": "Db" }
+		},
+		"languages": { "Portuguese": "Portuguese" },
+		"tld": [".st"]
+	},
+	{
+		"name": {
+			"common": "Saudi Arabia",
+			"official": "Kingdom of Saudi Arabia"
+		},
+		"cca2": "SA",
+		"cca3": "SAU",
+		"capital": ["Riyadh"],
+		"region": "Asia",
+		"subregion": "Western Asia",
+		"population": 35325004,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/sa.svg" },
+		"borders": ["IRQ", "JOR", "KWT", "OMN", "QAT", "ARE", "YEM"],
+		"currencies": { "SAR": { "name": "Saudi riyal", "symbol": "ر.س" } },
+		"languages": { "Arabic": "Arabic" },
+		"tld": [".sa", ".السعودية"]
+	},
+	{
+		"name": { "common": "Scotland", "official": "Scotland" },
+		"cca2": "",
+		"cca3": "",
+		"capital": ["Edinburgh"],
+		"region": "Europe",
+		"subregion": "Northern Europe",
+		"population": 5439842,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/gb-sct.svg" },
+		"borders": [],
+		"currencies": { "GBP": { "name": "British pound", "symbol": "£" } },
+		"languages": {
+			"English": "English",
+			"Scots": "Scots",
+			"Scottish Gaelic": "Scottish Gaelic"
+		},
+		"tld": [".uk", ".scot"]
+	},
+	{
+		"name": { "common": "Senegal", "official": "Republic of Senegal" },
+		"cca2": "SN",
+		"cca3": "SEN",
+		"capital": ["Dakar"],
+		"region": "Africa",
+		"subregion": "Western Africa",
+		"population": 19575061,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/sn.svg" },
+		"borders": ["GMB", "GIN", "GNB", "MLI", "MRT"],
+		"currencies": {
+			"XOF": { "name": "West African CFA franc", "symbol": "Fr" }
+		},
+		"languages": { "French": "French" },
+		"tld": [".sn"]
+	},
+	{
+		"name": { "common": "Serbia", "official": "Republic of Serbia" },
+		"cca2": "RS",
+		"cca3": "SRB",
+		"capital": ["Belgrade"],
+		"region": "Europe",
+		"subregion": "Southeast Europe",
+		"population": 6532019,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/rs.svg" },
+		"borders": ["BIH", "BGR", "HRV", "HUN", "UNK", "MKD", "MNE", "ROU"],
+		"currencies": { "RSD": { "name": "Serbian dinar", "symbol": "дин." } },
+		"languages": { "Serbian": "Serbian" },
+		"tld": [".rs", ".срб"]
+	},
+	{
+		"name": {
+			"common": "Seychelles",
+			"official": "Republic of Seychelles"
+		},
+		"cca2": "SC",
+		"cca3": "SYC",
+		"capital": ["Victoria"],
+		"region": "Africa",
+		"subregion": "Eastern Africa",
+		"population": 123565,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/sc.svg" },
+		"borders": [],
+		"currencies": { "SCR": { "name": "Seychellois rupee", "symbol": "₨" } },
+		"languages": {
+			"Seychellois Creole": "Seychellois Creole",
+			"English": "English",
+			"French": "French"
+		},
+		"tld": [".sc"]
+	},
+	{
+		"name": {
+			"common": "Sierra Leone",
+			"official": "Republic of Sierra Leone"
+		},
+		"cca2": "SL",
+		"cca3": "SLE",
+		"capital": ["Freetown"],
+		"region": "Africa",
+		"subregion": "Western Africa",
+		"population": 8460512,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/sl.svg" },
+		"borders": ["GIN", "LBR"],
+		"currencies": {
+			"SLE": { "name": "Sierra Leonean leone", "symbol": "Le" }
+		},
+		"languages": { "English": "English" },
+		"tld": [".sl"]
+	},
+	{
+		"name": { "common": "Singapore", "official": "Republic of Singapore" },
+		"cca2": "SG",
+		"cca3": "SGP",
+		"capital": ["Singapore"],
+		"region": "Asia",
+		"subregion": "South-Eastern Asia",
+		"population": 6208500,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/sg.svg" },
+		"borders": [],
+		"currencies": { "SGD": { "name": "Singapore dollar", "symbol": "$" } },
+		"languages": {
+			"English": "English",
+			"Chinese": "Chinese",
+			"Malay": "Malay",
+			"Tamil": "Tamil"
+		},
+		"tld": [".sg", ".新加坡", ".சிங்கப்பூர்"]
+	},
+	{
+		"name": { "common": "Sint Maarten", "official": "Sint Maarten" },
+		"cca2": "SX",
+		"cca3": "SXM",
+		"capital": ["Philipsburg"],
+		"region": "Americas",
+		"subregion": "Caribbean",
+		"population": 58477,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/sx.svg" },
+		"borders": ["MAF"],
+		"currencies": {
+			"XCG": { "name": "Caribbean guilder", "symbol": "Cg" }
+		},
+		"languages": {
+			"English": "English",
+			"French": "French",
+			"Dutch": "Dutch"
+		},
+		"tld": [".sx"]
+	},
+	{
+		"name": { "common": "Slovakia", "official": "Slovak Republic" },
+		"cca2": "SK",
+		"cca3": "SVK",
+		"capital": ["Bratislava"],
+		"region": "Europe",
+		"subregion": "Central Europe",
+		"population": 5401565,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/sk.svg" },
+		"borders": ["AUT", "CZE", "HUN", "POL", "UKR"],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "Slovak": "Slovak" },
+		"tld": [".sk"]
+	},
+	{
+		"name": { "common": "Slovenia", "official": "Republic of Slovenia" },
+		"cca2": "SI",
+		"cca3": "SVN",
+		"capital": ["Ljubljana"],
+		"region": "Europe",
+		"subregion": "Central Europe",
+		"population": 2138751,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/si.svg" },
+		"borders": ["AUT", "HRV", "ITA", "HUN"],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "Slovenian": "Slovenian" },
+		"tld": [".si"]
+	},
+	{
+		"name": { "common": "Solomon Islands", "official": "Solomon Islands" },
+		"cca2": "SB",
+		"cca3": "SLB",
+		"capital": ["Honiara"],
+		"region": "Oceania",
+		"subregion": "Melanesia",
+		"population": 828857,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/sb.svg" },
+		"borders": [],
+		"currencies": {
+			"SBD": { "name": "Solomon Islands dollar", "symbol": "$" }
+		},
+		"languages": { "English": "English" },
+		"tld": [".sb"]
+	},
+	{
+		"name": {
+			"common": "Somalia",
+			"official": "Federal Republic of Somalia"
+		},
+		"cca2": "SO",
+		"cca3": "SOM",
+		"capital": ["Mogadishu"],
+		"region": "Africa",
+		"subregion": "Eastern Africa",
+		"population": 20305907,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/so.svg" },
+		"borders": ["DJI", "ETH", "KEN"],
+		"currencies": { "SOS": { "name": "Somali shilling", "symbol": "Sh" } },
+		"languages": { "Arabic": "Arabic", "Somali": "Somali" },
+		"tld": [".so"]
+	},
+	{
+		"name": {
+			"common": "Somaliland",
+			"official": "Republic of Somaliland"
+		},
+		"cca2": "",
+		"cca3": "",
+		"capital": ["Hargeisa"],
+		"region": "Africa",
+		"subregion": "Eastern Africa",
+		"population": 4914100,
+		"flags": {
+			"svg": "https://flags.restcountries.com/v5/svg/somaliland.svg"
+		},
+		"borders": ["DJI", "ETH", "SOM"],
+		"currencies": {
+			"SLSH": { "name": "Somaliland shilling", "symbol": "Sl.Sh" }
+		},
+		"languages": {
+			"Somali": "Somali",
+			"Arabic": "Arabic",
+			"English": "English"
+		},
+		"tld": []
+	},
+	{
+		"name": {
+			"common": "South Africa",
+			"official": "Republic of South Africa"
+		},
+		"cca2": "ZA",
+		"cca3": "ZAF",
+		"capital": ["Pretoria", "Cape Town", "Bloemfontein"],
+		"region": "Africa",
+		"subregion": "Southern Africa",
+		"population": 63015904,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/za.svg" },
+		"borders": ["BWA", "LSO", "MOZ", "NAM", "SWZ", "ZWE"],
+		"currencies": {
+			"ZAR": { "name": "South African rand", "symbol": "R" }
+		},
+		"languages": {
+			"Afrikaans": "Afrikaans",
+			"English": "English",
+			"Southern Ndebele": "Southern Ndebele",
+			"Northern Sotho": "Northern Sotho",
+			"Sotho": "Sotho",
+			"Swazi": "Swazi",
+			"Tswana": "Tswana",
+			"Tsonga": "Tsonga",
+			"Venda": "Venda",
+			"Xhosa": "Xhosa",
+			"Zulu": "Zulu"
+		},
+		"tld": [".za"]
+	},
+	{
+		"name": {
+			"common": "South Georgia",
+			"official": "South Georgia and the South Sandwich Islands"
+		},
+		"cca2": "GS",
+		"cca3": "SGS",
+		"capital": ["King Edward Point"],
+		"region": "Antarctic",
+		"subregion": "",
+		"population": 20,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/gs.svg" },
+		"borders": [],
+		"currencies": { "GBP": { "name": "British pound", "symbol": "£" } },
+		"languages": { "English": "English" },
+		"tld": [".gs"]
+	},
+	{
+		"name": { "common": "South Korea", "official": "Republic of Korea" },
+		"cca2": "KR",
+		"cca3": "KOR",
+		"capital": ["Seoul"],
+		"region": "Asia",
+		"subregion": "Eastern Asia",
+		"population": 51106229,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/kr.svg" },
+		"borders": ["PRK"],
+		"currencies": { "KRW": { "name": "South Korean won", "symbol": "₩" } },
+		"languages": { "Korean": "Korean" },
+		"tld": [".kr", ".한국"]
+	},
+	{
+		"name": {
+			"common": "South Ossetia",
+			"official": "Republic of South Ossetia"
+		},
+		"cca2": "",
+		"cca3": "",
+		"capital": ["Tskhinvali"],
+		"region": "Asia",
+		"subregion": "Western Asia",
+		"population": 56520,
+		"flags": {
+			"svg": "https://flags.restcountries.com/v5/svg/south-ossetia.svg"
+		},
+		"borders": ["GEO", "RUS"],
+		"currencies": { "RUB": { "name": "Russian ruble", "symbol": "₽" } },
+		"languages": { "Ossetic": "Ossetic", "Russian": "Russian" },
+		"tld": []
+	},
+	{
+		"name": {
+			"common": "South Sudan",
+			"official": "Republic of South Sudan"
+		},
+		"cca2": "SS",
+		"cca3": "SSD",
+		"capital": ["Juba"],
+		"region": "Africa",
+		"subregion": "Middle Africa",
+		"population": 12703714,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ss.svg" },
+		"borders": ["CAF", "COD", "ETH", "KEN", "SDN", "UGA"],
+		"currencies": {
+			"SSP": { "name": "South Sudanese pound", "symbol": "£" }
+		},
+		"languages": { "English": "English" },
+		"tld": [".ss"]
+	},
+	{
+		"name": { "common": "Spain", "official": "Kingdom of Spain" },
+		"cca2": "ES",
+		"cca3": "ESP",
+		"capital": ["Madrid"],
+		"region": "Europe",
+		"subregion": "Southern Europe",
+		"population": 49935642,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/es.svg" },
+		"borders": ["AND", "FRA", "GIB", "PRT", "MAR"],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": {
+			"Spanish": "Spanish",
+			"Catalan": "Catalan",
+			"Basque": "Basque",
+			"Galician": "Galician",
+			"Aranese": "Aranese"
+		},
+		"tld": [".es"]
+	},
+	{
+		"name": {
+			"common": "Sri Lanka",
+			"official": "Democratic Socialist Republic of Sri Lanka"
+		},
+		"cca2": "LK",
+		"cca3": "LKA",
+		"capital": ["Sri Jayawardenepura Kotte"],
+		"region": "Asia",
+		"subregion": "Southern Asia",
+		"population": 21756000,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/lk.svg" },
+		"borders": [],
+		"currencies": { "LKR": { "name": "Sri Lankan rupee", "symbol": "Rs" } },
+		"languages": { "Sinhala": "Sinhala", "Tamil": "Tamil" },
+		"tld": [".lk", ".இலங்கை", ".ලංකා"]
+	},
+	{
+		"name": { "common": "Sudan", "official": "Republic of the Sudan" },
+		"cca2": "SD",
+		"cca3": "SDN",
+		"capital": ["Khartoum"],
+		"region": "Africa",
+		"subregion": "Northern Africa",
+		"population": 53282719,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/sd.svg" },
+		"borders": ["CAF", "TCD", "EGY", "ERI", "ETH", "LBY", "SSD"],
+		"currencies": { "SDG": { "name": "Sudanese pound", "symbol": "ج.س" } },
+		"languages": { "Arabic": "Arabic", "English": "English" },
+		"tld": [".sd"]
+	},
+	{
+		"name": { "common": "Suriname", "official": "Republic of Suriname" },
+		"cca2": "SR",
+		"cca3": "SUR",
+		"capital": ["Paramaribo"],
+		"region": "Americas",
+		"subregion": "South America",
+		"population": 616500,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/sr.svg" },
+		"borders": ["BRA", "GUF", "GUY"],
+		"currencies": { "SRD": { "name": "Surinamese dollar", "symbol": "$" } },
+		"languages": { "Dutch": "Dutch" },
+		"tld": [".sr"]
+	},
+	{
+		"name": {
+			"common": "Svalbard and Jan Mayen",
+			"official": "Svalbard og Jan Mayen"
+		},
+		"cca2": "SJ",
+		"cca3": "SJM",
+		"capital": ["Longyearbyen"],
+		"region": "Europe",
+		"subregion": "Northern Europe",
+		"population": 2562,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/sj.svg" },
+		"borders": [],
+		"currencies": { "NOK": { "name": "Norwegian krone", "symbol": "kr" } },
+		"languages": { "Norwegian": "Norwegian" },
+		"tld": [".sj"]
+	},
+	{
+		"name": { "common": "Sweden", "official": "Kingdom of Sweden" },
+		"cca2": "SE",
+		"cca3": "SWE",
+		"capital": ["Stockholm"],
+		"region": "Europe",
+		"subregion": "Northern Europe",
+		"population": 10623148,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/se.svg" },
+		"borders": ["FIN", "NOR"],
+		"currencies": { "SEK": { "name": "Swedish krona", "symbol": "kr" } },
+		"languages": { "Swedish": "Swedish" },
+		"tld": [".se"]
+	},
+	{
+		"name": { "common": "Switzerland", "official": "Swiss Confederation" },
+		"cca2": "CH",
+		"cca3": "CHE",
+		"capital": ["Bern"],
+		"region": "Europe",
+		"subregion": "Western Europe",
+		"population": 9175991,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ch.svg" },
+		"borders": ["AUT", "FRA", "ITA", "LIE", "DEU"],
+		"currencies": { "CHF": { "name": "Swiss franc", "symbol": "Fr" } },
+		"languages": {
+			"French": "French",
+			"Swiss German": "Swiss German",
+			"Italian": "Italian",
+			"Romansh": "Romansh"
+		},
+		"tld": [".ch"]
+	},
+	{
+		"name": { "common": "Syria", "official": "Syrian Arab Republic" },
+		"cca2": "SY",
+		"cca3": "SYR",
+		"capital": ["Damascus"],
+		"region": "Asia",
+		"subregion": "Western Asia",
+		"population": 26472497,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/sy.svg" },
+		"borders": ["IRQ", "ISR", "JOR", "LBN", "TUR"],
+		"currencies": { "SYP": { "name": "Syrian pound", "symbol": "£" } },
+		"languages": { "Arabic": "Arabic" },
+		"tld": [".sy", "سوريا."]
+	},
+	{
+		"name": {
+			"common": "Taiwan",
+			"official": "Republic of China (Taiwan)"
+		},
+		"cca2": "TW",
+		"cca3": "TWN",
+		"capital": ["Taipei"],
+		"region": "Asia",
+		"subregion": "Eastern Asia",
+		"population": 23204000,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/tw.svg" },
+		"borders": [],
+		"currencies": { "TWD": { "name": "New Taiwan dollar", "symbol": "$" } },
+		"languages": { "Chinese": "Chinese" },
+		"tld": [".tw", ".台灣", ".台湾"]
+	},
+	{
+		"name": {
+			"common": "Tajikistan",
+			"official": "Republic of Tajikistan"
+		},
+		"cca2": "TJ",
+		"cca3": "TJK",
+		"capital": ["Dushanbe"],
+		"region": "Asia",
+		"subregion": "Central Asia",
+		"population": 10721000,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/tj.svg" },
+		"borders": ["AFG", "CHN", "KGZ", "UZB"],
+		"currencies": {
+			"TJS": { "name": "Tajikistani somoni", "symbol": "ЅМ" }
+		},
+		"languages": { "Russian": "Russian", "Tajik": "Tajik" },
+		"tld": [".tj"]
+	},
+	{
+		"name": {
+			"common": "Tanzania",
+			"official": "United Republic of Tanzania"
+		},
+		"cca2": "TZ",
+		"cca3": "TZA",
+		"capital": ["Dodoma"],
+		"region": "Africa",
+		"subregion": "Eastern Africa",
+		"population": 70038850,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/tz.svg" },
+		"borders": ["BDI", "COD", "KEN", "MWI", "MOZ", "RWA", "UGA", "ZMB"],
+		"currencies": {
+			"TZS": { "name": "Tanzanian shilling", "symbol": "Sh" }
+		},
+		"languages": { "English": "English", "Swahili": "Swahili" },
+		"tld": [".tz"]
+	},
+	{
+		"name": { "common": "Thailand", "official": "Kingdom of Thailand" },
+		"cca2": "TH",
+		"cca3": "THA",
+		"capital": ["Bangkok"],
+		"region": "Asia",
+		"subregion": "South-Eastern Asia",
+		"population": 70250751,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/th.svg" },
+		"borders": ["MMR", "KHM", "LAO", "MYS"],
+		"currencies": { "THB": { "name": "Thai baht", "symbol": "฿" } },
+		"languages": { "Thai": "Thai" },
+		"tld": [".th", ".ไทย"]
+	},
+	{
+		"name": {
+			"common": "Timor-Leste",
+			"official": "Democratic Republic of Timor-Leste"
+		},
+		"cca2": "TL",
+		"cca3": "TLS",
+		"capital": ["Dili"],
+		"region": "Asia",
+		"subregion": "South-Eastern Asia",
+		"population": 1409452,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/tl.svg" },
+		"borders": ["IDN"],
+		"currencies": {
+			"USD": { "name": "United States dollar", "symbol": "$" }
+		},
+		"languages": { "Portuguese": "Portuguese", "Tetum": "Tetum" },
+		"tld": [".tl"]
+	},
+	{
+		"name": { "common": "Togo", "official": "Togolese Republic" },
+		"cca2": "TG",
+		"cca3": "TGO",
+		"capital": ["Lomé"],
+		"region": "Africa",
+		"subregion": "Western Africa",
+		"population": 8095498,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/tg.svg" },
+		"borders": ["BEN", "BFA", "GHA"],
+		"currencies": {
+			"XOF": { "name": "West African CFA franc", "symbol": "Fr" }
+		},
+		"languages": { "French": "French" },
+		"tld": [".tg"]
+	},
+	{
+		"name": { "common": "Tokelau", "official": "Tokelau" },
+		"cca2": "TK",
+		"cca3": "TKL",
+		"capital": ["Fakaofo"],
+		"region": "Oceania",
+		"subregion": "Polynesia",
+		"population": 1411,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/tk.svg" },
+		"borders": [],
+		"currencies": {
+			"NZD": { "name": "New Zealand dollar", "symbol": "$" }
+		},
+		"languages": {
+			"English": "English",
+			"Samoan": "Samoan",
+			"Tokelauan": "Tokelauan"
+		},
+		"tld": [".tk"]
+	},
+	{
+		"name": { "common": "Tonga", "official": "Kingdom of Tonga" },
+		"cca2": "TO",
+		"cca3": "TON",
+		"capital": ["Nuku'alofa"],
+		"region": "Oceania",
+		"subregion": "Polynesia",
+		"population": 100179,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/to.svg" },
+		"borders": [],
+		"currencies": { "TOP": { "name": "Tongan paʻanga", "symbol": "T$" } },
+		"languages": { "English": "English", "Tongan": "Tongan" },
+		"tld": [".to"]
+	},
+	{
+		"name": {
+			"common": "Trinidad and Tobago",
+			"official": "Republic of Trinidad and Tobago"
+		},
+		"cca2": "TT",
+		"cca3": "TTO",
+		"capital": ["Port of Spain"],
+		"region": "Americas",
+		"subregion": "Caribbean",
+		"population": 1512779,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/tt.svg" },
+		"borders": [],
+		"currencies": {
+			"TTD": { "name": "Trinidad and Tobago dollar", "symbol": "$" }
+		},
+		"languages": { "English": "English" },
+		"tld": [".tt"]
+	},
+	{
+		"name": { "common": "Tunisia", "official": "Republic of Tunisia" },
+		"cca2": "TN",
+		"cca3": "TUN",
+		"capital": ["Tunis"],
+		"region": "Africa",
+		"subregion": "Northern Africa",
+		"population": 11992843,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/tn.svg" },
+		"borders": ["DZA", "LBY"],
+		"currencies": { "TND": { "name": "Tunisian dinar", "symbol": "د.ت" } },
+		"languages": { "Arabic": "Arabic" },
+		"tld": [".tn"]
+	},
+	{
+		"name": { "common": "Turkey", "official": "Republic of Türkiye" },
+		"cca2": "TR",
+		"cca3": "TUR",
+		"capital": ["Ankara"],
+		"region": "Asia",
+		"subregion": "Western Asia",
+		"population": 86502286,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/tr.svg" },
+		"borders": ["ARM", "AZE", "BGR", "GEO", "GRC", "IRN", "IRQ", "SYR"],
+		"currencies": { "TRY": { "name": "Turkish lira", "symbol": "₺" } },
+		"languages": { "Turkish": "Turkish" },
+		"tld": [".tr"]
+	},
+	{
+		"name": { "common": "Turkmenistan", "official": "Turkmenistan" },
+		"cca2": "TM",
+		"cca3": "TKM",
+		"capital": ["Ashgabat"],
+		"region": "Asia",
+		"subregion": "Central Asia",
+		"population": 7057841,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/tm.svg" },
+		"borders": ["AFG", "IRN", "KAZ", "UZB"],
+		"currencies": {
+			"TMT": { "name": "Turkmenistan manat", "symbol": "m" }
+		},
+		"languages": { "Russian": "Russian", "Turkmen": "Turkmen" },
+		"tld": [".tm"]
+	},
+	{
+		"name": {
+			"common": "Turks and Caicos Islands",
+			"official": "Turks and Caicos Islands"
+		},
+		"cca2": "TC",
+		"cca3": "TCA",
+		"capital": ["Cockburn Town"],
+		"region": "Americas",
+		"subregion": "Caribbean",
+		"population": 52299,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/tc.svg" },
+		"borders": [],
+		"currencies": {
+			"USD": { "name": "United States dollar", "symbol": "$" }
+		},
+		"languages": { "English": "English" },
+		"tld": [".tc"]
+	},
+	{
+		"name": { "common": "Tuvalu", "official": "Tuvalu" },
+		"cca2": "TV",
+		"cca3": "TUV",
+		"capital": ["Funafuti"],
+		"region": "Oceania",
+		"subregion": "Polynesia",
+		"population": 10643,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/tv.svg" },
+		"borders": [],
+		"currencies": {
+			"AUD": { "name": "Australian dollar", "symbol": "$" },
+			"TVD": { "name": "Tuvaluan dollar", "symbol": "$" }
+		},
+		"languages": { "English": "English", "Tuvaluan": "Tuvaluan" },
+		"tld": [".tv"]
+	},
+	{
+		"name": { "common": "Uganda", "official": "Republic of Uganda" },
+		"cca2": "UG",
+		"cca3": "UGA",
+		"capital": ["Kampala"],
+		"region": "Africa",
+		"subregion": "Eastern Africa",
+		"population": 45905417,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ug.svg" },
+		"borders": ["COD", "KEN", "RWA", "SSD", "TZA"],
+		"currencies": { "UGX": { "name": "Ugandan shilling", "symbol": "Sh" } },
+		"languages": { "English": "English", "Swahili": "Swahili" },
+		"tld": [".ug"]
+	},
+	{
+		"name": { "common": "Ukraine", "official": "Ukraine" },
+		"cca2": "UA",
+		"cca3": "UKR",
+		"capital": ["Kyiv"],
+		"region": "Europe",
+		"subregion": "Eastern Europe",
+		"population": 28500000,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ua.svg" },
+		"borders": ["BLR", "HUN", "MDA", "POL", "ROU", "RUS", "SVK"],
+		"currencies": { "UAH": { "name": "Ukrainian hryvnia", "symbol": "₴" } },
+		"languages": { "Ukrainian": "Ukrainian" },
+		"tld": [".ua", ".укр"]
+	},
+	{
+		"name": {
+			"common": "United Arab Emirates",
+			"official": "United Arab Emirates"
+		},
+		"cca2": "AE",
+		"cca3": "ARE",
+		"capital": ["Abu Dhabi"],
+		"region": "Asia",
+		"subregion": "Western Asia",
+		"population": 11027129,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ae.svg" },
+		"borders": ["OMN", "SAU"],
+		"currencies": {
+			"AED": { "name": "United Arab Emirates dirham", "symbol": "د.إ" }
+		},
+		"languages": { "Arabic": "Arabic" },
+		"tld": [".ae", "امارات."]
+	},
+	{
+		"name": {
+			"common": "United Kingdom",
+			"official": "United Kingdom of Great Britain and Northern Ireland"
+		},
+		"cca2": "GB",
+		"cca3": "GBR",
+		"capital": ["London"],
+		"region": "Europe",
+		"subregion": "Northern Europe",
+		"population": 66912637,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/gb.svg" },
+		"borders": ["IRL"],
+		"currencies": { "GBP": { "name": "British pound", "symbol": "£" } },
+		"languages": { "English": "English" },
+		"tld": [".uk", ".gb"]
+	},
+	{
+		"name": {
+			"common": "United States",
+			"official": "United States of America"
+		},
+		"cca2": "US",
+		"cca3": "USA",
+		"capital": ["Washington, D.C."],
+		"region": "Americas",
+		"subregion": "North America",
+		"population": 342294771,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/us.svg" },
+		"borders": ["CAN", "MEX"],
+		"currencies": {
+			"USD": { "name": "United States dollar", "symbol": "$" }
+		},
+		"languages": { "English": "English" },
+		"tld": [".us"]
+	},
+	{
+		"name": {
+			"common": "United States Minor Outlying Islands",
+			"official": "United States Minor Outlying Islands"
+		},
+		"cca2": "UM",
+		"cca3": "UMI",
+		"capital": [],
+		"region": "Americas",
+		"subregion": "North America",
+		"population": 300,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/um.svg" },
+		"borders": [],
+		"currencies": {
+			"USD": { "name": "United States dollar", "symbol": "$" }
+		},
+		"languages": { "English": "English" },
+		"tld": [".us"]
+	},
+	{
+		"name": {
+			"common": "United States Virgin Islands",
+			"official": "Virgin Islands of the United States"
+		},
+		"cca2": "VI",
+		"cca3": "VIR",
+		"capital": ["Charlotte Amalie"],
+		"region": "Americas",
+		"subregion": "Caribbean",
+		"population": 87146,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/vi.svg" },
+		"borders": [],
+		"currencies": {
+			"USD": { "name": "United States dollar", "symbol": "$" }
+		},
+		"languages": { "English": "English" },
+		"tld": [".vi"]
+	},
+	{
+		"name": {
+			"common": "Uruguay",
+			"official": "Oriental Republic of Uruguay"
+		},
+		"cca2": "UY",
+		"cca3": "URY",
+		"capital": ["Montevideo"],
+		"region": "Americas",
+		"subregion": "South America",
+		"population": 3480601,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/uy.svg" },
+		"borders": ["ARG", "BRA"],
+		"currencies": { "UYU": { "name": "Uruguayan peso", "symbol": "$" } },
+		"languages": { "Spanish": "Spanish" },
+		"tld": [".uy"]
+	},
+	{
+		"name": {
+			"common": "Uzbekistan",
+			"official": "Republic of Uzbekistan"
+		},
+		"cca2": "UZ",
+		"cca3": "UZB",
+		"capital": ["Tashkent"],
+		"region": "Asia",
+		"subregion": "Central Asia",
+		"population": 39047321,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/uz.svg" },
+		"borders": ["AFG", "KAZ", "KGZ", "TJK", "TKM"],
+		"currencies": {
+			"UZS": { "name": "Uzbekistani soʻm", "symbol": "so'm" }
+		},
+		"languages": { "Russian": "Russian", "Uzbek": "Uzbek" },
+		"tld": [".uz"]
+	},
+	{
+		"name": { "common": "Vanuatu", "official": "Republic of Vanuatu" },
+		"cca2": "VU",
+		"cca3": "VUT",
+		"capital": ["Port Vila"],
+		"region": "Oceania",
+		"subregion": "Melanesia",
+		"population": 343320,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/vu.svg" },
+		"borders": [],
+		"currencies": { "VUV": { "name": "Vanuatu vatu", "symbol": "Vt" } },
+		"languages": {
+			"Bislama": "Bislama",
+			"English": "English",
+			"French": "French"
+		},
+		"tld": [".vu"]
+	},
+	{
+		"name": { "common": "Vatican City", "official": "Vatican City State" },
+		"cca2": "VA",
+		"cca3": "VAT",
+		"capital": ["Vatican City"],
+		"region": "Europe",
+		"subregion": "Southern Europe",
+		"population": 882,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/va.svg" },
+		"borders": ["ITA"],
+		"currencies": { "EUR": { "name": "Euro", "symbol": "€" } },
+		"languages": { "Italian": "Italian", "Latin": "Latin" },
+		"tld": [".va"]
+	},
+	{
+		"name": {
+			"common": "Venezuela",
+			"official": "Bolivarian Republic of Venezuela"
+		},
+		"cca2": "VE",
+		"cca3": "VEN",
+		"capital": ["Caracas"],
+		"region": "Americas",
+		"subregion": "South America",
+		"population": 28633711,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ve.svg" },
+		"borders": ["BRA", "COL", "GUY"],
+		"currencies": {
+			"VES": { "name": "Venezuelan bolívar soberano", "symbol": "Bs.S." }
+		},
+		"languages": { "Spanish": "Spanish" },
+		"tld": [".ve"]
+	},
+	{
+		"name": {
+			"common": "Vietnam",
+			"official": "Socialist Republic of Vietnam"
+		},
+		"cca2": "VN",
+		"cca3": "VNM",
+		"capital": ["Hanoi"],
+		"region": "Asia",
+		"subregion": "South-Eastern Asia",
+		"population": 102300000,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/vn.svg" },
+		"borders": ["KHM", "CHN", "LAO"],
+		"currencies": { "VND": { "name": "Vietnamese đồng", "symbol": "₫" } },
+		"languages": { "Vietnamese": "Vietnamese" },
+		"tld": [".vn"]
+	},
+	{
+		"name": { "common": "Wales", "official": "Wales" },
+		"cca2": "",
+		"cca3": "",
+		"capital": ["Cardiff"],
+		"region": "Europe",
+		"subregion": "Northern Europe",
+		"population": 3107494,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/gb-wls.svg" },
+		"borders": [],
+		"currencies": { "GBP": { "name": "British pound", "symbol": "£" } },
+		"languages": { "English": "English", "Welsh": "Welsh" },
+		"tld": [".uk", ".wales", ".cymru"]
+	},
+	{
+		"name": {
+			"common": "Wallis and Futuna",
+			"official": "Territory of the Wallis and Futuna Islands"
+		},
+		"cca2": "WF",
+		"cca3": "WLF",
+		"capital": ["Mata-Utu"],
+		"region": "Oceania",
+		"subregion": "Polynesia",
+		"population": 11151,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/wf.svg" },
+		"borders": [],
+		"currencies": { "XPF": { "name": "CFP franc", "symbol": "₣" } },
+		"languages": { "French": "French" },
+		"tld": [".wf"]
+	},
+	{
+		"name": {
+			"common": "Western Sahara",
+			"official": "Sahrawi Arab Democratic Republic"
+		},
+		"cca2": "EH",
+		"cca3": "ESH",
+		"capital": ["El Aaiún"],
+		"region": "Africa",
+		"subregion": "Northern Africa",
+		"population": 510713,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/eh.svg" },
+		"borders": ["DZA", "MRT", "MAR"],
+		"currencies": {
+			"DZD": { "name": "Algerian dinar", "symbol": "د.ج" },
+			"MAD": { "name": "Moroccan dirham", "symbol": "د.م." },
+			"MRU": { "name": "Mauritanian ouguiya", "symbol": "UM" }
+		},
+		"languages": {
+			"Hassaniya Arabic": "Hassaniya Arabic",
+			"Spanish": "Spanish"
+		},
+		"tld": [".eh"]
+	},
+	{
+		"name": { "common": "Yemen", "official": "Republic of Yemen" },
+		"cca2": "YE",
+		"cca3": "YEM",
+		"capital": ["Sana'a"],
+		"region": "Asia",
+		"subregion": "Western Asia",
+		"population": 32684503,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/ye.svg" },
+		"borders": ["OMN", "SAU"],
+		"currencies": { "YER": { "name": "Yemeni rial", "symbol": "﷼" } },
+		"languages": { "Arabic": "Arabic" },
+		"tld": [".ye"]
+	},
+	{
+		"name": { "common": "Zambia", "official": "Republic of Zambia" },
+		"cca2": "ZM",
+		"cca3": "ZMB",
+		"capital": ["Lusaka"],
+		"region": "Africa",
+		"subregion": "Eastern Africa",
+		"population": 23003214,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/zm.svg" },
+		"borders": ["AGO", "BWA", "COD", "MWI", "MOZ", "NAM", "TZA", "ZWE"],
+		"currencies": { "ZMW": { "name": "Zambian kwacha", "symbol": "ZK" } },
+		"languages": { "English": "English" },
+		"tld": [".zm"]
+	},
+	{
+		"name": { "common": "Zimbabwe", "official": "Republic of Zimbabwe" },
+		"cca2": "ZW",
+		"cca3": "ZWE",
+		"capital": ["Harare"],
+		"region": "Africa",
+		"subregion": "Southern Africa",
+		"population": 16175966,
+		"flags": { "svg": "https://flags.restcountries.com/v5/svg/zw.svg" },
+		"borders": ["BWA", "MOZ", "ZAF", "ZMB"],
+		"currencies": {
+			"USD": { "name": "United States dollar", "symbol": "$" },
+			"ZWG": { "name": "Zimbabwe Gold", "symbol": "ZiG" }
+		},
+		"languages": {
+			"Barwe": "Barwe",
+			"English": "English",
+			"Kalanga": "Kalanga",
+			"Khoisan languages": "Khoisan languages",
+			"Ndau": "Ndau",
+			"Northern Ndebele": "Northern Ndebele",
+			"Chichewa": "Chichewa",
+			"Shona": "Shona",
+			"Sotho": "Sotho",
+			"Tonga (Zambia)": "Tonga (Zambia)",
+			"Tswana": "Tswana",
+			"Tsonga": "Tsonga",
+			"Venda": "Venda",
+			"Xhosa": "Xhosa",
+			"Zimbabwean Sign Language": "Zimbabwean Sign Language"
+		},
+		"tld": [".zw"]
+	}
+]

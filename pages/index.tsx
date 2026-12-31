@@ -1,14 +1,10 @@
-import { useQuery } from "@tanstack/react-query";
 import CountriesList from "@/components/countries-list";
 import FilterCountry from "@/components/filter-country";
 import SearchCountry from "@/components/search-country";
-import { countriesKey, fetchCountries } from "@/utils/queries";
+import { getAllCountries } from "@/utils/rest-countries";
 
 export default function HomePage() {
-	const { data: countries, isPending } = useQuery({
-		queryKey: countriesKey,
-		queryFn: fetchCountries,
-	});
+	const countries = getAllCountries();
 
 	return (
 		<div className="mx-auto w-11/12 max-w-7xl py-8">
@@ -27,27 +23,7 @@ export default function HomePage() {
 				<FilterCountry />
 			</div>
 
-			{isPending ? (
-				<CountriesListSkeleton />
-			) : (
-				<CountriesList countries={countries ?? []} />
-			)}
-		</div>
-	);
-}
-
-function CountriesListSkeleton() {
-	return (
-		<div
-			aria-hidden
-			className="mt-12 grid grid-cols-1 items-stretch gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4"
-		>
-			{Array.from({ length: 12 }, (_, index) => (
-				<div
-					key={index}
-					className="card-elegant rounded-elegant animate-shimmer h-64 overflow-hidden"
-				/>
-			))}
+			<CountriesList countries={countries} />
 		</div>
 	);
 }
