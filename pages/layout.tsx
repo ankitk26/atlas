@@ -1,7 +1,7 @@
 import "@fontsource-variable/outfit";
-import "@fontsource-variable/playfair-display";
 import "@/styles/global.css";
 import Header from "@/components/header";
+import MobileNav from "@/components/mobile-nav";
 import CountryProvider from "@/provider/country-provider";
 import ThemeProvider from "@/provider/theme-provider";
 
@@ -14,7 +14,8 @@ export default function Layout({ children }: Props) {
 		<ThemeProvider>
 			<CountryProvider>
 				<Header />
-				<main className="pb-20">{children}</main>
+				<main className="pb-32 md:pb-20">{children}</main>
+				<MobileNav />
 			</CountryProvider>
 		</ThemeProvider>
 	);

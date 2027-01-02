@@ -1,4 +1,5 @@
 import { useCountries } from "@/provider/country-provider";
+import { SCOPE_LABELS, SCOPES } from "@/utils/quiz";
 import {
 	Select,
 	SelectContent,
@@ -10,18 +11,17 @@ import {
 
 const regions = [
 	{ value: "All", label: "All Regions" },
-	{ value: "Africa", label: "Africa" },
-	{ value: "Americas", label: "Americas" },
-	{ value: "Asia", label: "Asia" },
-	{ value: "Europe", label: "Europe" },
-	{ value: "Oceania", label: "Oceania" },
+	...SCOPES.filter((scope) => scope !== "World").map((scope) => ({
+		value: scope,
+		label: SCOPE_LABELS[scope],
+	})),
 ];
 
 export default function FilterCountry() {
 	const { region, setRegion } = useCountries();
 
 	return (
-		<div className="w-full max-w-[200px]">
+		<div className="w-full sm:max-w-[200px]">
 			<Select
 				value={region}
 				onValueChange={(val) => setRegion(val || "All")}

@@ -1,12 +1,19 @@
 # Atlas
 
-A simple country explorer built with [Void](https://void.cloud), deployed to Cloudflare Workers.
+A geography learning app built with [Void](https://void.cloud), deployed to Cloudflare Workers.
 
 **Live:** https://atlas.antr.workers.dev
 
 ## What it does
 
-Shows all countries with their flags, population, region, and capital. You can search and filter by region. Click on a country to see more details like currencies, languages, and border countries.
+Learn geography basics through four modes, each playable for the whole world or a single continent:
+
+- **Map Quiz** — an unlabelled map; type a country name, hit Enter, and it lights up. Score shows how much of the map you've covered.
+- **Flag Quiz** — name the country from its flag.
+- **Flashcards** — flip through countries; mark "already know this" and the card never comes back.
+- **Capitals** — see a country, recall its capital city.
+
+The old country explorer (search, region filter, and per-country details) is still available at `/explore`.
 
 ## Running locally
 
@@ -28,7 +35,7 @@ Open http://localhost:5173
 
 Void's file-based conventions:
 
-- `pages/` — UI: `index.tsx` (home), `countries/[code].tsx` (detail), `_not-found`, `_error`
+- `pages/` — UI: `index.tsx` (learning hub), `quiz/map.tsx`, `quiz/flags.tsx`, `flashcards.tsx`, `capitals.tsx`, `explore.tsx` (country browser), `countries/[code].tsx` (detail), `_not-found`, `_error`
 - `pages/*.server.ts` — server loaders that fetch country data
 - `src/` — shared components, providers, types, and utilities
 - `public/` — static assets

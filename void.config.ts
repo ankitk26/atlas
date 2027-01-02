@@ -24,7 +24,7 @@ export default defineConfig({
 			{
 				name: "description",
 				content:
-					"Discover countries, cultures, and continents. A curated collection of nations from every corner of the globe.",
+					"Learn geography basics: map quiz, flag quiz, flashcards and capitals for the whole world or a single continent.",
 			},
 		],
 		// Runs before React hydrates to prevent theme flash.

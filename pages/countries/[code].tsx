@@ -1,6 +1,5 @@
 import { Link } from "@void/react";
 import { useState } from "react";
-import BackButton from "@/components/back-button";
 import CountryGlobe from "@/components/country-globe";
 import { formatPopulation } from "@/utils/format-population";
 import type { Props } from "./[code].server";
@@ -9,9 +8,7 @@ export default function CountryPage({ country, borderCountries }: Props) {
 	const [view, setView] = useState<"flag" | "globe">("flag");
 
 	return (
-		<div className="mx-auto w-11/12 max-w-7xl py-8">
-			<BackButton />
-
+		<div className="container-page py-8">
 			<div className="mt-12 grid items-start gap-12 lg:grid-cols-2 lg:gap-20">
 				<div className="animate-slide-up opacity-0">
 					<div className="mb-4 flex justify-center gap-1">

@@ -1,5 +1,6 @@
 import { useCountries } from "@/provider/country-provider";
 import { Country } from "@/types";
+import { isInScope, type Scope } from "@/utils/quiz";
 import CountryCard from "./country-card";
 
 interface Props {
@@ -13,7 +14,7 @@ export default function CountriesList({ countries }: Props) {
 		if (region === "All") {
 			return true;
 		}
-		return country.region === region;
+		return isInScope(country, region as Scope);
 	});
 
 	const filteredCountries = countriesByRegion.filter((country) => {
@@ -35,14 +36,14 @@ export default function CountriesList({ countries }: Props) {
 	}
 
 	return (
-		<div className="mt-12">
-			<div className="mb-8 flex items-center gap-4">
+		<div className="mt-6 md:mt-12">
+			<div className="mb-4 flex items-center gap-4 md:mb-8">
 				<span className="text-label">
 					{filteredCountries.length} countries
 				</span>
 				<div className="divider" />
 			</div>
-			<div className="grid grid-cols-1 items-stretch gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
+			<div className="grid grid-cols-2 items-stretch gap-3 sm:grid-cols-2 sm:gap-6 lg:grid-cols-3 xl:grid-cols-4">
 				{filteredCountries?.map((country: Country, index: number) => (
 					<CountryCard
 						key={country.cca2}

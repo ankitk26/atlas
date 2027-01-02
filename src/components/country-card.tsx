@@ -26,15 +26,17 @@ export default function CountryCard({ country, index = 0 }: Props) {
 					/>
 				</div>
 
-				<div className="flex flex-1 flex-col p-5">
-					<h2 className="font-display group-hover:text-muted mb-4 text-lg tracking-tight transition-colors duration-200 ease-out md:text-xl">
+				<div className="flex flex-1 flex-col p-3 sm:p-5">
+					<h2 className="font-display group-hover:text-muted mb-2 text-sm tracking-tight transition-colors duration-200 ease-out sm:mb-4 sm:text-lg md:text-xl">
 						{country.name.common}
 					</h2>
 
-					<dl className="mt-auto space-y-2 text-sm">
+					<dl className="mt-auto space-y-1 text-xs sm:space-y-2 sm:text-sm">
 						{country.population > 0 && (
 							<div className="flex gap-2">
-								<dt className="text-label w-24">Population</dt>
+								<dt className="text-label w-16 sm:w-24">
+									Population
+								</dt>
 								<dd className="text-muted font-light">
 									{formatPopulation(country.population)}
 								</dd>
@@ -42,7 +44,9 @@ export default function CountryCard({ country, index = 0 }: Props) {
 						)}
 						{country.region && (
 							<div className="flex gap-2">
-								<dt className="text-label w-24">Region</dt>
+								<dt className="text-label w-16 sm:w-24">
+									Region
+								</dt>
 								<dd className="text-muted font-light">
 									{country.region}
 								</dd>
@@ -50,8 +54,10 @@ export default function CountryCard({ country, index = 0 }: Props) {
 						)}
 						{country.capital && country.capital.length > 0 && (
 							<div className="flex gap-2">
-								<dt className="text-label w-24">Capital</dt>
-								<dd className="text-muted font-light">
+								<dt className="text-label w-16 sm:w-24">
+									Capital
+								</dt>
+								<dd className="text-muted truncate font-light">
 									{country.capital[0]}
 								</dd>
 							</div>
